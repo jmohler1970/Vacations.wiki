@@ -1,6 +1,6 @@
 ## Day 1 - We, June 10th
 
--	8:00	Wake up
+-	8:00	:alarm_clock:
 -	9:30	Orange County Airport		([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
 -	14:30	Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
 -	15:00	WalMart _optional_			([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7))
@@ -17,7 +17,7 @@
 
 ## Day 2 - Th, June 11th
 
--	7:00	Wake up
+-	7:00	:alarm_clock:
 -	7:00	[Make ferry reservations]
 -	9:00	Snow Goose Produce _optional_	([Map](https://goo.gl/maps/7q15FCnh5jiRBuuDA))
 -	10:00	Peace Arch Historical Park	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19))
@@ -33,7 +33,7 @@
 
 ## Day 3 - Fr, June 12th
 
--	7:00	Wake Up
+-	7:00	:alarm_clock:
 -	7:30	Friday Harbor Ferry			91 Front St S, Friday Harbor, WA 98250
 -	8:00	Orcas Island	Ferry			8368 Orcas Rd, Orcas, WA 98280
 -	9:30	Orcas Adventures			3786 Olga Rd, Olga, WA 98279
@@ -49,7 +49,7 @@
 
 ## Day 4 - Sa, June 13th
 
--	9:00	Wake Up
+-	9:00	:alarm_clock:
 -	12:00	Mystical Mermaid			270 Spring St, Friday Harbor, WA 98250
 -	13:00	The Whale Museum			62 1st St N, Friday Harbor, WA 98250
 -	14:00	Spring Street Deli			135 Spring St, Friday Harbor, WA 98250
