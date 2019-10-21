@@ -2,6 +2,10 @@
 
 -	8:00	:alarm_clock:
 -	9:30	Orange County Airport		([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
+ ([Airport](https://www.ocair.com))
+
+***
+
 -	14:30	Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
 -	15:00	WalMart _optional_			([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7))
 -	15:20	Bent Burgers 			([Map](https://goo.gl/maps/PH9dZSuvU3kb9KWUA))
