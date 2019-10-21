@@ -1,8 +1,8 @@
 ## Day 1 - We, June 10th
 
 -	8:00	Wake up
--	9:30	Orange County Airport		([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
--	14:30	Seattle-Tacoma Int'l Airport	17801 International Blvd, Seattle WA, 98158
+-	9:30	Orange County Airport		[Map](https://goo.gl/maps/4oTrrNnBcnu11CND7)
+-	14:30	Seattle-Tacoma Int'l Airport	[Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)
 -	15:00	WalGreens 			275 Rainier Ave S, Renton, WA 98057
 -	15:20	Bent Burgers 			5100 Dawson St, Seattle, WA 98118
 -	16:00	Seward Park			6006 Lakeshore Dr. S, Seattle, WA 98118
