@@ -1,17 +1,18 @@
 ## Day 1 - We, June 10th
 
 -	8:00	Wake up
--	9:30	Orange County Airport		[Map](https://goo.gl/maps/4oTrrNnBcnu11CND7)
--	14:30	Seattle-Tacoma Int'l Airport	[Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)
--	15:00	WalGreens 			275 Rainier Ave S, Renton, WA 98057
--	15:20	Bent Burgers 			5100 Dawson St, Seattle, WA 98118
--	16:00	Seward Park			6006 Lakeshore Dr. S, Seattle, WA 98118
--	16:30	Mount Baker Beach		2205 Lake Washington Blvd S, Seattle, WA 98144
--	17:00	East Port Viewpoint		1400 Lake Washington Blvd S, Seattle, WA 98144
--	17:30	Madison Park Beach		1900 43rd Ave E, Seattle, WA, 98112
--	17:30	Scoop Du Jour (O)		4029 E Madison St, Seattle, WA 98112 
--	19:00	Town Gyro & Burger 		1429 Ave D, Snohomish, WA 98290
--	21:00	Angel of The Winds		3438 Stoluckquamish Ln, Arlington, WA 98223 
+-	9:30	Orange County Airport		([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
+-	14:30	Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
+-	15:00	WalMart _optional_			([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7))
+-	15:20	Bent Burgers 			([Map](https://goo.gl/maps/PH9dZSuvU3kb9KWUA))
+-	16:00	Seward Park			([Map](https://goo.gl/maps/3i275uvaTkXExTJT6))
+-	16:30	Leschi Park			([Map](https://goo.gl/maps/SjxreQt3hN9sX1iR6))
+-	17:00	East Portal Viewpoint		([Map](https://goo.gl/maps/QHLF51HvKXM8LWqh6))
+-	17:30	Colman Beach			([Map](https://goo.gl/maps/y9UkRZJGuKF87rsU7))
+-	17:30	Madison Park Beach		([Map](https://goo.gl/maps/UC8nb4quUvegz5J59))
+-	17:30	Scoop Du Jour _optional_	([Map](https://goo.gl/maps/jdDehsLHWswRe2mN7))
+-	19:00	Town Gyro & Burger 		([Map](https://goo.gl/maps/qu5iP3qs5pJQBb2s5))
+-	21:00	Angel of The Winds		([Map](https://g.page/AOTWCasinoresort?share))
 
 
 ## Day 2 - Th, June 11th
