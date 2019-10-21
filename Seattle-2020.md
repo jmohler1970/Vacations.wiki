@@ -22,15 +22,18 @@
 ## Day 2 - Th, June 11th
 
 -	7:00	:alarm_clock:
--	7:00	[Make ferry reservations]
+-	7:00	Make ferry reservations ([Reservations](https://secureapps.wsdot.wa.gov/Ferries/Reservations/Vehicle/default.aspx))
 -	9:00	Snow Goose Produce _optional_	([Map](https://goo.gl/maps/7q15FCnh5jiRBuuDA))
 -	10:00	Peace Arch Historical Park	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19))
+
+***
+
 -	12:00	Peace Arch City Cafe		([Map](https://goo.gl/maps/ug8d6y3C4CmM9Sqp6))
 -	14:00	Tesla Supercharger		([Map](https://goo.gl/maps/MbH7cPgkEhYguamv5))
 -	14:30	Faithland Growers		([Map](https://goo.gl/maps/VBTd22ghfPhtEKwNA))
 -	15:30	Deception Pass Bridge		([Map](https://goo.gl/maps/1UseDACGETJ91uFg8))
 -	16:00	Anacortez Ferry Terminal	([Map](https://goo.gl/maps/fToExBDbQYDRjpBq9))
--	18:00	Friday Harbor Ferry		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6))
+-	18:00	Friday Harbor Ferry		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) ([Schedules](https://www.wsdot.com/ferries/schedule/))
 -	18:30	Earthbox Inn & Spa		([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8))
 -	19:00	Van Go’s Pizza			([Map](https://g.page/vangopizza?share))
 
@@ -38,7 +41,7 @@
 ## Day 3 - Fr, June 12th
 
 -	7:00	:alarm_clock:
--	7:30	Friday Harbor Ferry			91 Front St S, Friday Harbor, WA 98250
+-	7:30	Friday Harbor Ferry			([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6))
 -	8:00	Orcas Island	Ferry			8368 Orcas Rd, Orcas, WA 98280
 -	9:30	Orcas Adventures			3786 Olga Rd, Olga, WA 98279
 -	13:30	Mia’s					123 N Beach Rd, Eastsound, WA 98245
@@ -46,7 +49,7 @@
 -	17:00	Ellsworth Storey’s Tower		4960 Mt. Constitution Rd, Olga, WA 98279
 -	18:00	Pizzeria Portofino (O)		274 A St. Eastsound, WA 98245
 -	19:00	Orcas Island	Ferry			8368 Orcas Rd, Orcas, WA 98280
--	20:30	Friday Harbor Ferry			91 Front St S, Friday Harbor, WA 98250
+-	20:30	Friday Harbor Ferry			([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6))
 -	21:00	Earthbox Inn & Spa			410 Spring St, Friday Harbor, WA 98250
 
 
@@ -76,7 +79,7 @@
 
 ## Day 6 - Mo, June 15th
 
--	Friday Harbor Ferry		91 Front St S, Friday Harbor, WA 98250
+-	Friday Harbor Ferry		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6))
 -	Anacortez Ferry Terminal	2100 Ferry Terminal Rd, Anacortez, WA 98221
 -	Fort Casey State Park	1280 Engle Rd, Coupeville, WA 98239
 -	Coupeville Ferry Dock	1400 Engle Rd, Coupeville, WA 98239
