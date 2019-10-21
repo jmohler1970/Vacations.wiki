@@ -19,17 +19,16 @@
 
 -	7:00	Wake up
 -	7:00	[Make ferry reservations]
--	9:00	Snow Goose Produce (O)		- 15170 Fir Island Rd, Mt. Vernon, WA 98273
--	10:00	Peace Arch Historical Park		- 19 A St, Blaine, WA 98230
--	12:00	Peace Arch City Cafe		- 658 Peace Portal Dr, Blaine, WA 98230
--	12:00	Railway Cafe 			- 795 Peace Portal Dr, Blaine, WA 98230
--	14:00	Tesla Supercharger			- 9384 Old Hwy 99 N, Burlington, WA 98233
--	14:30	Faithland Growers			- 16918 WA-20, Mt Vernon, WA 98273
--	15:30	Deception Pass Bridge		- WA 98277
--	16:00	Anacortez Ferry Terminal		- 2100 Ferry Terminal Rd, Anacortez, WA 98221
--	18:00	Friday Harbor Ferry			- 91 Front St S, Friday Harbor, WA 98250
--	18:30	Earthbox Inn & Spa			- 410 Spring St, Friday Harbor, WA 98250 
--	19:00	Van Go’s Pizza			- 180 Web St, Friday Harbor, WA 98250
+-	9:00	Snow Goose Produce _optional_	([Map](https://goo.gl/maps/7q15FCnh5jiRBuuDA))
+-	10:00	Peace Arch Historical Park	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19))
+-	12:00	Peace Arch City Cafe		([Map](https://goo.gl/maps/ug8d6y3C4CmM9Sqp6))
+-	14:00	Tesla Supercharger		([Map](https://goo.gl/maps/MbH7cPgkEhYguamv5))
+-	14:30	Faithland Growers		([Map](https://goo.gl/maps/VBTd22ghfPhtEKwNA))
+-	15:30	Deception Pass Bridge		([Map](https://goo.gl/maps/1UseDACGETJ91uFg8))
+-	16:00	Anacortez Ferry Terminal	([Map](https://goo.gl/maps/fToExBDbQYDRjpBq9))
+-	18:00	Friday Harbor Ferry		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6))
+-	18:30	Earthbox Inn & Spa		([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8))
+-	19:00	Van Go’s Pizza			([Map](https://g.page/vangopizza?share))
 
 
 ## Day 3 - Fr, June 12th
