@@ -127,7 +127,7 @@
 -	8:00 :alarm_clock:
 -	9:30 Seattle Ferry Terminal	801 Alaskan Way, Seattle, WA 98104
 -	10:30 The Seattle Great Wheel	1301 Alaskan Way, Seattle, WA 98101
--       11:00 Food
+-	11:00 Food
 -	12:00 Argosy Cruises		1101 Alaskan Way Pier 55, Seattle, WA 98101
 
 ***
@@ -135,7 +135,7 @@
 -	3:30 Argosy Cruises		Westlake Ave N, Seattle, WA 98109
 -	4:00 Westlake Center		400 Pine St, Seattle, WA 98101
 -	4:30 Space Needle		400 Broad St, Seattle, WA 98101
--       6:00 Food
+-	6:00 Food
 -	7:00 Seattle Ferry Terminal	801 Alaskan Way, Seattle, WA 98104
 -	8:30 Hampton Inn & Suites  :sleeping:	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 
@@ -161,7 +161,7 @@
 -	9:15 Hampton Inn & Suites :running:	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 -	10:00 Southworth Ferry Terminal	 ([Map](https://goo.gl/maps/EPCsXzM8vtMPEZs48)) (Leaves at 10:20)
 -	11:00 Fauntleroy Terminal		([Map](https://goo.gl/maps/9wpwBzQC292kMERS9)) (Arrives at 11:00)
--       11:50 WalGreens w/charger _optional_ ([Map](https://goo.gl/maps/csxgA4Wce4da8qYJ7))
+-	11:50 WalGreens w/charger _optional_ ([Map](https://goo.gl/maps/csxgA4Wce4da8qYJ7))
 -	12:00 Zippy’s Giant Burgers :hamburger: 	([Map](https://goo.gl/maps/P8TVE1HCuTk2fQHD9)) ([Zippy's](http://zippysgiantburgers.com/))
 
 ***
