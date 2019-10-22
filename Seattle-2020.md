@@ -2,8 +2,8 @@
 
 -	8:00	:alarm_clock:
 -	9:30	Orange County Airport		([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
- ([Airport](https://www.ocair.com))
-
+ ([Airport](https://www.ocair.com)) ([Terminals PDF](https://www.ocair.com/maps/pdfs/terminalmap-081419.pdf))
+-	11:30	Delta 5779 Departure
 ***
 
 -	2:30	Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
