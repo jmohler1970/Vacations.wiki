@@ -1,42 +1,54 @@
 ## Day 1 - We, June 10th
 
 -	8:00	:alarm_clock:
--	9:30	Orange County Airport		([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
- ([Airport](https://www.ocair.com)) ([Terminals PDF](https://www.ocair.com/maps/pdfs/terminalmap-081419.pdf))
+-	9:30	Orange County Airport	([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
+				([Airport](https://www.ocair.com)) 
+				([Terminals PDF](https://www.ocair.com/maps/pdfs/terminalmap-081419.pdf))
 -	11:30	Delta 5779 Departure
 ***
 
--	2:30	Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
--	3:00	WalMart _optional_		([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7))
--	3:30	Bent Burgers 			([Map](https://goo.gl/maps/PH9dZSuvU3kb9KWUA))
--	4:00	Seward Park			([Map](https://goo.gl/maps/3i275uvaTkXExTJT6))
--	4:30	Leschi Park			([Map](https://goo.gl/maps/SjxreQt3hN9sX1iR6))
--	5:00	East Portal Viewpoint		([Map](https://goo.gl/maps/QHLF51HvKXM8LWqh6))
--	5:30	Colman Beach			([Map](https://goo.gl/maps/y9UkRZJGuKF87rsU7))
--	5:30	Madison Park Beach		([Map](https://goo.gl/maps/UC8nb4quUvegz5J59))
--	6:00	Scoop Du Jour _optional_	([Map](https://goo.gl/maps/jdDehsLHWswRe2mN7))
--	7:00	Town Gyro & Burger 		([Map](https://goo.gl/maps/qu5iP3qs5pJQBb2s5))
--	9:00	Angel of The Winds :sleeping:	([Map](https://g.page/AOTWCasinoresort?share))
-
+- 2:30	Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
+- 3:00	WalMart _optional_		([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7))
+- 3:30	Bent Burgers 			([Map](https://goo.gl/maps/PH9dZSuvU3kb9KWUA)) 
+					([Yelp](https://www.yelp.com/biz/bent-burgers-seattle))
+- 4:00	Seward Park			([Map](https://goo.gl/maps/3i275uvaTkXExTJT6))
+					([Yelp](https://www.yelp.com/biz/seward-park-seattle-3))
+- 4:30	Leschi Park _optional_		([Map](https://goo.gl/maps/SjxreQt3hN9sX1iR6))
+					([Yelp](https://www.yelp.com/biz/leschi-park-seattle))
+- 5:00	East Portal Viewpoint		([Map](https://goo.gl/maps/QHLF51HvKXM8LWqh6))
+					([Yelp](https://www.yelp.com/biz/east-portal-viewpoint-seattle))
+- 5:30	Colman Beach			([Map](https://goo.gl/maps/y9UkRZJGuKF87rsU7))
+					([Yelp](https://www.yelp.com/biz/colman-park-seattle))
+- 5:30	Madison Park Beach		([Map](https://goo.gl/maps/UC8nb4quUvegz5J59))
+					([Yelp](https://www.yelp.com/biz/madison-park-beach-seattle-2))
+- 6:00	Scoop Du Jour _optional_	([Map](https://goo.gl/maps/jdDehsLHWswRe2mN7))
+					([Yelp](https://www.yelp.com/biz/scoop-du-jour-ice-creamery-seattle))
+- 7:00	Town Gyro & Burger 		([Map](https://goo.gl/maps/qu5iP3qs5pJQBb2s5))
+					([Yelp](https://www.yelp.com/biz/town-gyro-and-burger-snohomish))
+- 9:00	Angel of The Winds :sleeping:	([Map](https://g.page/AOTWCasinoresort?share))
+					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington))
 
 ## Day 2 - Th, June 11th
 
--	7:00	:alarm_clock:
--	7:00	Make ferry reservations ([Reservations](https://secureapps.wsdot.wa.gov/Ferries/Reservations/Vehicle/default.aspx))
--	9:00	Snow Goose Produce _optional_	([Map](https://goo.gl/maps/7q15FCnh5jiRBuuDA))
--	10:00	Peace Arch Historical Park	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19))
--	12:00	Peace Arch City Cafe		([Map](https://goo.gl/maps/ug8d6y3C4CmM9Sqp6))
-
+- 7:00	:alarm_clock:
+- 7:00	Make ferry reservations ([Reservations](https://secureapps.wsdot.wa.gov/Ferries/Reservations/Vehicle/default.aspx))
+- 9:00	Snow Goose Produce _optional_	([Map](https://goo.gl/maps/7q15FCnh5jiRBuuDA))
+					([Yelp](https://www.yelp.com/biz/snow-goose-produce-mount-vernon-2))
+- 10:00	Peace Arch Historical Park	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19))
+					([Yelp](https://www.yelp.com/biz/peace-arch-state-park-blaine))
+- 12:00	Peace Arch City Cafe		([Map](https://goo.gl/maps/ug8d6y3C4CmM9Sqp6))
+					([Yelp](https://www.yelp.com/biz/peace-arch-city-cafe-blaine))
 ***
 
--	2:00	Tesla Supercharger		([Map](https://goo.gl/maps/MbH7cPgkEhYguamv5))
--	2:30	Faithland Growers		([Map](https://goo.gl/maps/VBTd22ghfPhtEKwNA))
--	3:30	Deception Pass Bridge		([Map](https://goo.gl/maps/1UseDACGETJ91uFg8))
--	4:00	Anacortez Ferry Terminal	([Map](https://goo.gl/maps/fToExBDbQYDRjpBq9))
--	6:00	Friday Harbor Ferry		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) ([Schedules](https://www.wsdot.com/ferries/schedule/))
--	6:30	Earthbox Inn & Spa _optional_	([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8))
--	7:00	Van Go’s Pizza			([Map](https://g.page/vangopizza?share))
--	8:00	Earthbox Inn & Spa :sleeping:	([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8))
+- 2:00	Tesla Supercharger		([Map](https://goo.gl/maps/MbH7cPgkEhYguamv5))
+					([Yelp](https://www.yelp.com/biz/tesla-supercharger-burlington-burlington))
+- 2:30	Faithland Growers		([Map](https://goo.gl/maps/VBTd22ghfPhtEKwNA))
+- 3:30	Deception Pass Bridge		([Map](https://goo.gl/maps/1UseDACGETJ91uFg8))
+- 4:00	Anacortez Ferry Terminal	([Map](https://goo.gl/maps/fToExBDbQYDRjpBq9))
+- 6:00	Friday Harbor Ferry		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) ([Schedules](https://www.wsdot.com/ferries/schedule/))
+- 6:30	Earthbox Inn & Spa _optional_	([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8))
+- 7:00	Van Go’s Pizza			([Map](https://g.page/vangopizza?share))
+- 8:00	Earthbox Inn & Spa :sleeping:	([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8))
 
 
 ## Day 3 - Fr, June 12th
