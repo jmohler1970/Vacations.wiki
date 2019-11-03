@@ -108,19 +108,28 @@
 
 ***
 
--	1:00 Fort Casey State Park	1280 Engle Rd, Coupeville, WA 98239
--	2:15 Coupeville Ferry Dock	1400 Engle Rd, Coupeville, WA 98239
--	2:45 Port Townsend Terminal	1301 Water St, Port Townsend, WA 98368
--	3:00 Dogs-a-Foot		630 1/2 Water St, Port Townsend, WA 98368
--	4:00 Jefferson Museum of Art 	540 Water St, Port Townsend, WA 98368
--	7:00 Scoops & Bites _Optional_	50 Washington Ave, Bremerton WA 98337
--	8:00 Hampton Inn & Suites  :sleeping:	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
+- 1:00 Fort Casey State Park	([Map](https://goo.gl/maps/Jj6dhuQqwiFfhCpY6)) 
+				([Yelp](https://www.yelp.com/biz/fort-casey-historical-state-park-coupeville))
+- 2:15 Coupeville Ferry Dock	([Map](https://goo.gl/maps/Tp2RtuwQMFjemwA57))
+				([Yelp](https://www.yelp.com/biz/washington-state-ferries-keystone-coupeville))
+- 2:45 Port Townsend Terminal	([Map](https://goo.gl/maps/qLayg1utSxbti6bn6))
+				([Yelp](https://www.yelp.com/biz/washington-state-ferries-port-townsend))
+- 3:00 Dogs-a-Foot		([Map](https://goo.gl/maps/CAXTvSbDJ3R44D5h8))
+				([Yelp](https://www.yelp.com/biz/dogs-a-foot-port-townsend-3))
+- 4:00 Jefferson Museum of Art 	([Map](https://goo.gl/maps/pV4kgNPXicfB7VD16)) 
+				([Yelp](https://www.yelp.com/biz/jefferson-county-historical-society-and-museum-port-townsend))
+- 7:00 Scoops & Bites _Optional_ ([Map](https://goo.gl/maps/G39TMQdRXg3W58yX9))
+				([Yelp](https://www.yelp.com/biz/scoops-and-bites-bremerton))
+- 8:00 Hampton Inn & Suites  :sleeping:	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
+				([Yelp](https://www.yelp.com/biz/hampton-inn-and-suites-bremerton-bremerton))
 
 
 ## Day 7 - Tu, June 16th
 
 -	8:00 :alarm_clock:
--	10:00 Port Gamble Historic	32400 N Rainer Ave, Port Gamble, WA 98364
+- 10:00 Port Gamble Historic _optional_	([Map](https://goo.gl/maps/y9EQfsMJWkEf8LfP6))
+				([Yelp](https://www.yelp.com/biz/port-gamble-museum-port-gamble))
+				([Website](http://www.portgamble.com/museum)) Open only Fri, Sat, Sun
 -	12:00 Black Bear Diner	1471 E Washington St, Sequim, WA 98382
 -	12:00 Telsa Supercharger	1441 E Washington St, Sequim, WA 98382
 
