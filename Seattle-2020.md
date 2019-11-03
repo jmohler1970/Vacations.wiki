@@ -126,12 +126,14 @@
 
 ## Day 7 - Tu, June 16th
 
--	8:00 :alarm_clock:
+- 8:00 :alarm_clock:
 - 10:00 Port Gamble Historic _optional_	([Map](https://goo.gl/maps/y9EQfsMJWkEf8LfP6))
 				([Yelp](https://www.yelp.com/biz/port-gamble-museum-port-gamble))
-				([Website](http://www.portgamble.com/museum)) Open only Fri, Sat, Sun
--	12:00 Black Bear Diner	1471 E Washington St, Sequim, WA 98382
--	12:00 Telsa Supercharger	1441 E Washington St, Sequim, WA 98382
+				([Website](http://www.portgamble.com/museum)) Open only Fri, Sat, Sun (Looks like an extra $100 x 4 to move flights to accommodate this.)
+- 12:00 Black Bear Diner	([Map](https://goo.gl/maps/S2xNxd5QX6Ast4MP9)) 
+				([Yelp](https://www.yelp.com/biz/black-bear-diner-sequim))
+- 12:00 Telsa Supercharger	([Map](https://goo.gl/maps/UX12RY1QjzwrUSWi9)) 
+				(No Yelp)
 
 ***
 
