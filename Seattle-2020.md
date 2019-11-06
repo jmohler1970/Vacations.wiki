@@ -1,13 +1,14 @@
 ## Day 1 - We, June 10th
 
--	8:00	:alarm_clock:
--	9:30	Orange County Airport	([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
+- 8:00	:alarm_clock:
+- 9:30	Orange County Airport	([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
 				([Airport](https://www.ocair.com)) 
 				([Terminals PDF](https://www.ocair.com/maps/pdfs/terminalmap-081419.pdf))
--	11:30	Delta 5779 Departure
+- 10:00 Ruby's ([Yelp](https://www.yelp.com/biz/rubys-diner-santa-ana))
+- 11:35	Delta 5779 Departure
 ***
 
-- 2:30	Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
+- 2:39	Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
 - 3:00	WalMart _optional_		([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7))
 - 3:30	Bent Burgers 			([Map](https://goo.gl/maps/PH9dZSuvU3kb9KWUA)) 
 					([Yelp](https://www.yelp.com/biz/bent-burgers-seattle))
@@ -53,20 +54,20 @@
 
 ## Day 3 - Fr, June 12th
 
--	7:00	:alarm_clock:
--	7:30	Friday Harbor Ferry			([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6))
--	8:00	Orcas Island	Ferry			8368 Orcas Rd, Orcas, WA 98280
--	9:30	Orcas Adventures			3786 Olga Rd, Olga, WA 98279
+- 7:00	:alarm_clock:
+- 7:30	Friday Harbor Ferry			([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6))
+- 8:00	Orcas Island	Ferry			8368 Orcas Rd, Orcas, WA 98280
+- 9:30	Orcas Adventures			3786 Olga Rd, Olga, WA 98279
 
 ***
 
--	1:30	Mia’s					123 N Beach Rd, Eastsound, WA 98245
--	3:00	Orcas Island Historical M (O)	181 N Beach Rd, Eastsound, WA 98245
--	5:00	Ellsworth Storey’s Tower		4960 Mt. Constitution Rd, Olga, WA 98279
--	6:00	Pizzeria Portofino (O)		274 A St. Eastsound, WA 98245
--	7:00	Orcas Island	Ferry			8368 Orcas Rd, Orcas, WA 98280
--	8:30	Friday Harbor Ferry			([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6))
--	9:00	Earthbox Inn & Spa :sleeping:		([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8))
+- 1:30	Mia’s					123 N Beach Rd, Eastsound, WA 98245
+- 3:00	Orcas Island Historical M _optional_	181 N Beach Rd, Eastsound, WA 98245
+- 5:00	Ellsworth Storey’s Tower		([Map](https://goo.gl/maps/nKpqMytnZ7vqtJTq9)) ([Yelp](https://www.yelp.com/biz/mount-constitution-eastsound))
+- 6:00	Pizzeria Portofino _optional_		274 A St. Eastsound, WA 98245
+- 7:00	Orcas Island	Ferry			8368 Orcas Rd, Orcas, WA 98280
+- 8:30	Friday Harbor Ferry			([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6))
+- 9:00	Earthbox Inn & Spa :sleeping:		([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8))
 
 
 
@@ -137,13 +138,24 @@
 
 ***
 
--	2:00 Glines Canyon Dam 	Whiskey Bend Rd, Port Angeles, WA 98383
--	3:00 Hurricane Ridge Visitors	3002 Mt Angeles Rd, Port Angeles, WA 98362
--	4:00 Morse Creek Overlook	Port Angeles, WA 98362
--	4:30 Overlook - Victoria, BC _optional_	Port Angeles, WA 98362
--	5:00 Port Angeles City Pier	315 N Lincoln St, Port Angeles, WA 98362
--	5:30 Coyote BBQ Pub _optional_		201 E Front St, Port Angeles, WA 98362
--	8:00 Hampton Inn & Suites  :sleeping:	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
+- 2:00 Glines Canyon Dam Spillway Overlook 	([Map](https://goo.gl/maps/Zt6eDtThqpp5e8SM6))
+						([Google Photos](https://www.google.com/maps/place/Glines+Canyon+Dam+Spillway+Overlook/@48.0023681,-123.600155,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipObGxbBkOASfxcfrLyfSWKSPQOk6n5Phhco3QR8!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipObGxbBkOASfxcfrLyfSWKSPQOk6n5Phhco3QR8%3Dw140-h248-k-no!7i2268!8i4032!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548e4c76705ae197:0x7c21c3c20b2da08!8m2!3d48.0023683!4d-123.6001557))
+- 2:30 Madison Falls Trailhead 	([Map](https://goo.gl/maps/zu5fYnitcvZi36ng8))
+				([Yelp](https://www.yelp.com/biz/madison-falls-port-angeles))
+- 3:00 Hurricane Ridge Visitors	([Map](https://g.page/hurricane-ridge?share)) 
+				([Yelp](https://www.yelp.com/biz/hurricane-ridge-visitor-center-port-angeles))
+- 4:00 Morse Creek Overlook	([Map](https://goo.gl/maps/gzBA4q86dkfLxWBF6)) 
+				([Google Photos](https://www.google.com/maps/place/Morse+Creek+Overlook/@48.0125112,-123.3712433,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipNZ2B4sTGJtjFk_LqFWhiePkc8KP1-wbfNwpd9B!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipNZ2B4sTGJtjFk_LqFWhiePkc8KP1-wbfNwpd9B%3Dw213-h120-k-no!7i5312!8i2988!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548fb5c33d5031ad:0xe078cc8fa4532287!8m2!3d48.0125116!4d-123.3712426))
+- 4:30 Overlook - Victoria, BC _optional_	([Map](https://goo.gl/maps/ZfJisdKqi56VWkeRA)) 
+				([Google Photos](https://www.google.com/maps/place/Overlook+-+Victoria+B.C,+M.T+Douglas,+dungeness+Wildlife+refugee/@48.0138283,-123.3730116,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ%3Dw360-h170-k-no!7i4032!8i1908!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548fb58cbb28db05:0x7742fa386f73cc53!8m2!3d48.0139058!4d-123.3729297)
+- 5:00 Little Devil's Lunchbox _optional_ ([Map](https://goo.gl/maps/ojHyPZXn7Mx5iNpr7)) 
+					([Yelp](https://www.yelp.com/biz/little-devils-lunchbox-port-angeles))
+- 5:00 Coyote BBQ Pub _optional_ 	([Map](https://g.page/coyotebbqpub?share))
+					([Yelp](https://www.yelp.com/biz/coyote-bbq-pub-port-angeles))	
+					_Closed Mo, Tu_
+- 6:00 Port Angeles City Pier		([Map](https://goo.gl/maps/LYHuMKbJ5VSSWkYu5)) 
+					([Yelp](https://www.yelp.com/biz/city-pier-port-angeles))
+- 8:00 Hampton Inn & Suites  :sleeping:	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 
 ## Day 8 - We, June 17th
 
@@ -157,25 +169,27 @@
 
 -	3:30 Argosy Cruises		Westlake Ave N, Seattle, WA 98109
 -	4:00 Westlake Center		400 Pine St, Seattle, WA 98101
--	4:30 Space Needle		400 Broad St, Seattle, WA 98101
+-	4:30 Space Needle		([Map](https://goo.gl/maps/74J6JsCvkeG2YmsC7)) 
+					([Yelp](https://www.yelp.com/biz/space-needle-seattle)) 
+					([Website](https://www.spaceneedle.com/))
 -	6:00 Food
 -	7:00 Seattle Ferry Terminal	801 Alaskan Way, Seattle, WA 98104
 -	8:30 Hampton Inn & Suites  :sleeping:	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 
 ## Day 9 - Th, June 18th
 
--	8:00 :alarm_clock:
--	9:30 Seattle Ferry Terminal	801 Alaskan Way, Seattle, WA 98104
--	11:00 Klondike Gold Rush 	319 2nd Ave S, Seattle WA 98104
+- 8:00 :alarm_clock:
+- 9:30 Seattle Ferry Terminal	801 Alaskan Way, Seattle, WA 98104
+- 11:00 Klondike Gold Rush National Historic Park ([Map](https://goo.gl/maps/juq9HJfnjb9HY6gLA)) ([Yelp](https://www.yelp.com/biz/klondike-gold-rush-national-historical-park-seattle-unit-seattle))
 
 ***
 
--	1:00 Pecos Pit Bar-B-Que	2260 1st Ave S, Seattle, WA 98134
--	2:00Living Computers Museum	2245 1st Ave S, Seattle, WA 98134
--	5:00 Starbucks Reserve _optional_		2401 Utah Ave S, Seattle, WA 98134
--	5:00 Molly Moon’s Homemade _optional_	917 E Pine St, Seattle WA 98122
--	7:00 Seattle Ferry Terminal	801 Alaskan Way, Seattle, WA 98104
--	8:30 Hampton Inn & Suites  :sleeping:	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
+- 1:00 Pecos Pit Bar-B-Que	[Map](https://goo.gl/maps/WR8gn8VAAnhVS8yh6) ([Yelp](https://www.yelp.com/biz/pecos-pit-bar-b-que-seattle-3))
+- 2:00 Living Computers Museum + Labs	([Map](https://goo.gl/maps/k2oDjq3Ud2JHmtPq9)) ([Yelp](https://www.yelp.com/biz/living-computers-museum-labs-seattle)) ([Website](https://www.livingcomputers.org/)) _Closed: Mo Tu_
+- 5:00 Starbucks Reserve _optional_ [Map](https://goo.gl/maps/SVB4iovcivpzQbq2A) ([Yelp](https://www.yelp.com/biz/starbucks-seattle-397))
+- 6:00 Molly Moon’s Homemade _optional_	[Map](https://goo.gl/maps/p67MyCZwccuyEe1x9) ([Yelp](https://www.yelp.com/biz/molly-moons-homemade-ice-cream-seattle-3))
+- 7:00 Seattle Ferry Terminal	801 Alaskan Way, Seattle, WA 98104
+- 8:30 Hampton Inn & Suites  :sleeping:	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 
 
 ## Day 10 - Fr, June 19th
@@ -189,9 +203,17 @@
 
 ***
 
--	1:00 Seahurst Park _optional_		([Map](https://goo.gl/maps/HwYWTVMzNbT1pBu5A)) 
--	2:00 Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
--	6:00 Orange County Airport		([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
+- 1:00 Seahurst Park _optional_		([Map](https://goo.gl/maps/HwYWTVMzNbT1pBu5A)) 
+- 1:30 Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
+- 3:25 Departure
+- 6:19 Orange County Airport		([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
  ([Airport](https://www.ocair.com))
 
+OR
+
+- 5:00 Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
+- 6:55 Departure
+- 9:48 Orange County Airport		([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
+ ([Airport](https://www.ocair.com))
+ 
 
