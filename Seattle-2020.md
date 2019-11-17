@@ -1,11 +1,14 @@
 ## Day 1 - We, June 10th
 
-- 8:00	:alarm_clock:
-- 9:30	Orange County Airport	([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7))
-				([Airport](https://www.ocair.com)) 
-				([Terminals PDF](https://www.ocair.com/maps/pdfs/terminalmap-081419.pdf))
-- 10:00 Ruby's ([Yelp](https://www.yelp.com/biz/rubys-diner-santa-ana))
-- 11:35	Delta 5779 Departure
+| ---- | --- | ---- |
+| 8:00 | :alarm_clock: |
+| 8:30 | Pick up Lucia, Andrew, Adrian |
+| 9:30 | Orange County Airport | ([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7)) |
+| | | ([Airport](https://www.ocair.com)) | 
+| | | ([Terminals PDF](https://www.ocair.com/maps/pdfs/terminalmap-081419.pdf)) |
+| 10:00 | Ruby's ([Yelp](https://www.yelp.com/biz/rubys-diner-santa-ana)) |
+| 11:35 | Delta 5779 Departure |
+
 ***
 
 - 2:39	Seattle-Tacoma Int'l Airport	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9))
