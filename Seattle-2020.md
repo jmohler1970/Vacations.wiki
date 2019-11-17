@@ -9,7 +9,7 @@
 | 10:00 | Ruby's | | ([Yelp](https://www.yelp.com/biz/rubys-diner-santa-ana)) |
 | 11:35 | Delta 5779 Departure | |
 | 2:39 | Seattle-Tacoma Int'l Airport |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) |
-| 3:00 | WalMart _optional_	      |	([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7)) |
+| 3:00 | WalMart _optional_	      |	([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7)) | ([Chairs Available](https://www.walmart.com/store/2516/renton-wa/search?query=chair)) |
 | 3:30 | Bent Burgers | ([Map](https://goo.gl/maps/PH9dZSuvU3kb9KWUA)) | ([Yelp](https://www.yelp.com/biz/bent-burgers-seattle)) |
 | 4:00 | Seward Park | ([Map](https://goo.gl/maps/3i275uvaTkXExTJT6)) | 					([Yelp](https://www.yelp.com/biz/seward-park-seattle-3)) |
 | 4:30 | Leschi Park _optional_	| ([Map](https://goo.gl/maps/SjxreQt3hN9sX1iR6)) | 					([Yelp](https://www.yelp.com/biz/leschi-park-seattle)) |
