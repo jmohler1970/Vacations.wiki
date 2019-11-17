@@ -139,6 +139,29 @@
 
 |     |     |     |     |
 | --- | --- | --- | --- |
+| 7:00 | :alarm_clock: |
+| 8:15 | Bremerton Ferry Terminal |
+| 8:45 | Leave Bremerton |
+| 9:45 | Seattle Ferry Terminal |	([Map](https://goo.gl/maps/uBQVbmMehU1HTz8q6)) |
+| 10:30 | The Seattle Great Wheel |	([Map](https://goo.gl/maps/dFUuFVyrXVsFBqwc9)) | ([Website](http://seattlegreatwheel.com/)) |
+| 11:00 | Food |
+| 12:00 | Argosy Cruises |		([Map](https://goo.gl/maps/smof4bQAe1exnrwr9)) | ([Website](https://www.argosycruises.com/)) |
+
+***
+
+|     |     |     |     |
+| --- | --- | --- | --- |
+| 3:30 | Argosy Cruises	|	Westlake Ave N, Seattle, WA 98109 | ([Website](https://www.argosycruises.com/)) |
+| 4:00 | Westlake Center	|	400 Pine St, Seattle, WA 98101 |
+| 4:30 | Space Needle	|	([Map](https://goo.gl/maps/74J6JsCvkeG2YmsC7)) | 					([Yelp](https://www.yelp.com/biz/space-needle-seattle)) ([Website](https://www.spaceneedle.com/)) |
+| 6:00 | Food |
+| 7:00 | Seattle Ferry Terminal |	801 Alaskan Way, Seattle, WA 98104 |
+| 8:30 | Hampton Inn & Suites  :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
+
+## Day 8 - We, June 17th
+
+|     |     |     |     |
+| --- | --- | --- | --- |
 | 8:00 | :alarm_clock: |
 | 10:00 | Port Gamble Historic _optional_ |	([Map](https://goo.gl/maps/y9EQfsMJWkEf8LfP6)) | 				([Yelp](https://www.yelp.com/biz/port-gamble-museum-port-gamble)) ([Website](http://www.portgamble.com/museum)) Open only Fri, Sat, Sun (Looks like an extra $100 x 4 to move flights to accommodate this.) |
 | 12:00 | Black Bear Diner	| ([Map](https://goo.gl/maps/S2xNxd5QX6Ast4MP9)) | ([Yelp](https://www.yelp.com/biz/black-bear-diner-sequim)) |
@@ -158,26 +181,6 @@
 | 6:00 | Port Angeles City Pier	|	([Map](https://goo.gl/maps/LYHuMKbJ5VSSWkYu5)) | ([Yelp](https://www.yelp.com/biz/city-pier-port-angeles)) |
 | 8:00 | Hampton Inn & Suites  :sleeping: | ([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 
-## Day 8 - We, June 17th
-
-|     |     |     |     |
-| --- | --- | --- | --- |
-| 8:00 | :alarm_clock: |
-| 9:30 | Seattle Ferry Terminal |	801 Alaskan Way, Seattle, WA 98104 |
-| 10:30 | The Seattle Great Wheel |	1301 Alaskan Way, Seattle, WA 98101 |
-| 11:00 | Food |
-| 12:00 | Argosy Cruises |		1101 Alaskan Way Pier 55, Seattle, WA 98101 |
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
-| 3:30 | Argosy Cruises	|	Westlake Ave N, Seattle, WA 98109 |
-| 4:00 | Westlake Center	|	400 Pine St, Seattle, WA 98101 |
-| 4:30 | Space Needle	|	([Map](https://goo.gl/maps/74J6JsCvkeG2YmsC7)) | 					([Yelp](https://www.yelp.com/biz/space-needle-seattle)) ([Website](https://www.spaceneedle.com/)) |
-| 6:00 | Food |
-| 7:00 | Seattle Ferry Terminal |	801 Alaskan Way, Seattle, WA 98104 |
-| 8:30 | Hampton Inn & Suites  :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
 ## Day 9 - Th, June 18th
 
