@@ -8,11 +8,6 @@
 | 9:30 | Orange County Airport | ([Map](https://goo.gl/maps/4oTrrNnBcnu11CND7)) | ([Airport](https://www.ocair.com)) ([Terminals PDF](https://www.ocair.com/maps/pdfs/terminalmap-081419.pdf)) |
 | 10:00 | Ruby's | | ([Yelp](https://www.yelp.com/biz/rubys-diner-santa-ana)) |
 | 11:35 | Delta 5779 Departure | |
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
 | 2:39 | Seattle-Tacoma Int'l Airport |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) |
 | 3:00 | WalMart _optional_	      |	([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7)) |
 | 3:30 | Bent Burgers | ([Map](https://goo.gl/maps/PH9dZSuvU3kb9KWUA)) | ([Yelp](https://www.yelp.com/biz/bent-burgers-seattle)) |
@@ -35,12 +30,6 @@
 | 9:00 | Snow Goose Produce :icecream: _optional_  |	([Map](https://goo.gl/maps/7q15FCnh5jiRBuuDA)) | 					([Yelp](https://www.yelp.com/biz/snow-goose-produce-mount-vernon-2)) |
 | 10:00 | Peace Arch Historical Park :national_park: |	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-state-park-blaine)) |
 | 12:00 | Peace Arch City Cafe	|	([Map](https://goo.gl/maps/ug8d6y3C4CmM9Sqp6)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-city-cafe-blaine)) |
-
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
 | 2:00 | Tesla Supercharger | ([Map](https://goo.gl/maps/MbH7cPgkEhYguamv5)) | ([Yelp](https://www.yelp.com/biz/tesla-supercharger-burlington-burlington)) |
 | 2:30 | Faithland Growers :icecream: | ([Map](https://goo.gl/maps/VBTd22ghfPhtEKwNA)) | (No Yelp) |
 | 3:30 | Deception Pass Bridge | ([Map](https://goo.gl/maps/1UseDACGETJ91uFg8)) | [Yelp](https://www.yelp.com/biz/deception-pass-bridge-anacortes) |
@@ -59,11 +48,6 @@
 | 8:30 | Departure |
 | 9:15 | Orcas Island	Ferry :ferry: |	([Map](https://goo.gl/maps/4U5Cxu35L97mNG2K7)) | ([Yelp](https://www.yelp.com/biz/orcas-island-ferry-terminal-eastsound)) |
 | 10:00 | Orcas Adventures | ([Map](https://goo.gl/maps/HLtCYPHDjYgodPvk7)) | ([Yelp](https://www.yelp.com/biz/moran-state-park-eastsound))
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
 | 1:30 | Luna's Cafe & The Three Sisters Bakery	| ([Map](https://goo.gl/maps/DR2WEnz3HDhDN4vP7)) | [Website](https://www.lunas.cafe/) |
 | 3:00 | Orcas Island Historical Museum _optional_ |	([Map](https://goo.gl/maps/4pYsvhhTHaxYBm2c9)) | ([Yelp](https://www.yelp.com/biz/orcas-island-historical-museum-eastsound)) |
 | 5:00 | Ellsworth Storey’s Tower	|	([Map](https://goo.gl/maps/nKpqMytnZ7vqtJTq9)) | ([Yelp](https://www.yelp.com/biz/mount-constitution-eastsound)) |
@@ -77,18 +61,14 @@
 
 ## Day 4 - Sa, June 13th
 
+_Easy day_
+
 |     |     |     |     |
 | --- | --- | --- | --- |
 | 9:00 | :alarm_clock: |
-| 10:00 | :swimmering_man: |
-| 12:00 | Mystical Mermaid | ([Map](https://goo.gl/maps/d19LpDxsnuH1KnGo6)) | ([Website](https://www.mysticalmermaid.com/)) |
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
-| 1:00 | The Whale Museum | ([Map](https://goo.gl/maps/4aPheVjUJ3HL36L7A))	 |
+| 10:00 | :swimming_man: |
 | 2:00 | Spring Street Deli | ([Map](https://goo.gl/maps/Vp8xekJYchud4RTbA)) |
+| 1:00 | The Whale Museum | ([Map](https://goo.gl/maps/4aPheVjUJ3HL36L7A))	 |
 | 3:00 | San Juan Historical Museum _optional_	| ([Map](https://goo.gl/maps/eCTW9hkD4M7RETMJA)) | ([Map](http://www.sjmuseum.org/)) |
 | 4:00 | Kings Market |	([Map](https://goo.gl/maps/LvSpZMY4Cop9NSEv9)) | ([Website](http://www.kings-market.com/)) |
 | 5:00 | Earthbox Inn & Spa	 :sleeping: |	([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8)) |
@@ -102,11 +82,6 @@
 | 10:30 | American Camp Visitors |	([Map](https://goo.gl/maps/HEwRv8uwGXroUQuj9)) |
 | 11:00 | Cattle Point Lighthouse |	([Map](https://goo.gl/maps/w8bSc5x2GTFXYAV59)) |
 | 12:00 | Pelindaba Lavender Farm |	([Map](https://goo.gl/maps/2ovj4afzH8xLXPhz6)) |
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
 | 1:00 | Lime Kiln Point State Park	_Optional_ | ([Map](https://goo.gl/maps/kdLs3JadiyC81EWF8)) |
 | 2:00 | Krystal Acres Alpaca |	([Map](https://goo.gl/maps/Gy1voRPzU55AnMCm7)) |
 | 3:00 | Madrona Bar & Grill |	([Map](https://goo.gl/maps/dLcVwSakwF25iNKV6)) |
@@ -123,11 +98,6 @@
 | 10:30 | Friday Harbor Ferry :ferry: |		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) |
 | 11:05 | Departure |
 | 12:00 | Anacortes Ferry Terminal :ferry: | ([Map](https://goo.gl/maps/fToExBDbQYDRjpBq9)) | ([Yelp](https://www.yelp.com/biz/anacortes-ferry-terminal-anacortes)) |
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
 | 1:00 | Fort Casey State Park	| ([Map](https://goo.gl/maps/Jj6dhuQqwiFfhCpY6)) |
 ([Yelp](https://www.yelp.com/biz/fort-casey-historical-state-park-coupeville)) |
 | 2:15 | Coupeville Ferry Dock	| ([Map](https://goo.gl/maps/Tp2RtuwQMFjemwA57)) | ([Yelp](https://www.yelp.com/biz/washington-state-ferries-keystone-coupeville)) | 
@@ -149,12 +119,7 @@
 | 10:30 | The Seattle Great Wheel |	([Map](https://goo.gl/maps/dFUuFVyrXVsFBqwc9)) | ([Website](http://seattlegreatwheel.com/)) |
 | 11:00 | Food |
 | 12:00 | Argosy Cruises |		([Map](https://goo.gl/maps/smof4bQAe1exnrwr9)) | ([Website](https://www.argosycruises.com/)) |
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
-| 3:30 | Argosy Cruises	|	Westlake Ave N, Seattle, WA 98109 | ([Website](https://www.argosycruises.com/)) |
+| 3:30 | Argosy Cruises	| ([Map](https://goo.gl/maps/4u3cnVM1RVqmFjXUA)) | ([Website](https://www.argosycruises.com/)) |
 | 4:00 | Westlake Center	|	400 Pine St, Seattle, WA 98101 |
 | 4:30 | Space Needle	|	([Map](https://goo.gl/maps/74J6JsCvkeG2YmsC7)) | 					([Yelp](https://www.yelp.com/biz/space-needle-seattle)) ([Website](https://www.spaceneedle.com/)) |
 | 6:00 | Food |
@@ -169,11 +134,6 @@
 | 10:00 | Port Gamble Historic _optional_ |	([Map](https://goo.gl/maps/y9EQfsMJWkEf8LfP6)) | 				([Yelp](https://www.yelp.com/biz/port-gamble-museum-port-gamble)) ([Website](http://www.portgamble.com/museum)) Open only Fri, Sat, Sun (Looks like an extra $100 x 4 to move flights to accommodate this.) |
 | 12:00 | Black Bear Diner	| ([Map](https://goo.gl/maps/S2xNxd5QX6Ast4MP9)) | ([Yelp](https://www.yelp.com/biz/black-bear-diner-sequim)) |
 | 12:00 | Telsa Supercharger |	([Map](https://goo.gl/maps/UX12RY1QjzwrUSWi9)) | (No Yelp) |
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
 | 2:00 | Glines Canyon Dam Spillway Overlook |	([Map](https://goo.gl/maps/Zt6eDtThqpp5e8SM6)) | 						([Google Photos](https://www.google.com/maps/place/Glines+Canyon+Dam+Spillway+Overlook/@48.0023681,-123.600155,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipObGxbBkOASfxcfrLyfSWKSPQOk6n5Phhco3QR8!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipObGxbBkOASfxcfrLyfSWKSPQOk6n5Phhco3QR8%3Dw140-h248-k-no!7i2268!8i4032!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548e4c76705ae197:0x7c21c3c20b2da08!8m2!3d48.0023683!4d-123.6001557)) |
 | 2:30 | Madison Falls Trailhead |	([Map](https://goo.gl/maps/zu5fYnitcvZi36ng8)) | ([Yelp](https://www.yelp.com/biz/madison-falls-port-angeles)) |
 | 3:00 | Hurricane Ridge Visitors |	([Map](https://g.page/hurricane-ridge?share)) | ([Yelp](https://www.yelp.com/biz/hurricane-ridge-visitor-center-port-angeles)) |
@@ -192,11 +152,6 @@
 | 8:00 | :alarm_clock: |
 | 9:30 | Seattle Ferry Terminal :ferry: |	801 Alaskan Way, Seattle, WA 98104
 | 11:00 | Klondike Gold Rush National Historic Park :national_park: | ([Map](https://goo.gl/maps/juq9HJfnjb9HY6gLA)) | ([Yelp](https://www.yelp.com/biz/klondike-gold-rush-national-historical-park-seattle-unit-seattle)) |
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
 | 1:00 | Pecos Pit Bar-B-Que	| ([Map](https://goo.gl/maps/WR8gn8VAAnhVS8yh6)) | ([Yelp](https://www.yelp.com/biz/pecos-pit-bar-b-que-seattle-3))|
 | 2:00 | Living Computers Museum + Labs |	([Map](https://goo.gl/maps/k2oDjq3Ud2JHmtPq9)) | ([Yelp](https://www.yelp.com/biz/living-computers-museum-labs-seattle)) ([Website](https://www.livingcomputers.org/)) _Closed: Mo Tu_ |
 | 5:00 | Starbucks Reserve :coffee: _optional_ | [Map](https://goo.gl/maps/SVB4iovcivpzQbq2A) ([Yelp](https://www.yelp.com/biz/starbucks-seattle-397)) |
@@ -216,11 +171,6 @@
 | 11:00 | Fauntleroy Terminal :ferry:	|	([Map](https://goo.gl/maps/9wpwBzQC292kMERS9)) | 
 | 11:50 | WalGreens w/charger _optional_ | ([Map](https://goo.gl/maps/csxgA4Wce4da8qYJ7)) |
 | 12:00 | Zippy’s Giant Burgers :hamburger: |	([Map](https://goo.gl/maps/P8TVE1HCuTk2fQHD9)) | ([Zippy's](http://zippysgiantburgers.com/)) |
-
-***
-
-|     |     |     |     |
-| --- | --- | --- | --- |
 | 1:00 | Seahurst Park _optional_	|	([Map](https://goo.gl/maps/HwYWTVMzNbT1pBu5A))  |
 | 1:30 | Seattle-Tacoma Int'l Airport |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) |
 | 3:25 | Departure |
