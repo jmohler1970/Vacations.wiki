@@ -116,7 +116,7 @@
 |     |     |     |     |
 | --- | --- | --- | --- |
 | 8:00  | :alarm_clock: |
-| 8:00  | Ferry Reservations x 2 |  | https://secureapps.wsdot.wa.gov/ferries/reservations/Vehicle/SailingSchedule.aspx |
+| 8:00  | Ferry Reservations x 2 |  | ([Reservations](https://secureapps.wsdot.wa.gov/ferries/reservations/Vehicle/SailingSchedule.aspx)) |
 | 10:30 | Friday Harbor Ferry :ferry: |		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) |
 | 11:05 | Departure |
 | 12:00 | Anacortes Ferry Terminal :ferry: | ([Map](https://goo.gl/maps/fToExBDbQYDRjpBq9)) | ([Yelp](https://www.yelp.com/biz/anacortes-ferry-terminal-anacortes)) |
