@@ -26,11 +26,9 @@
 
 |     |     |     |     |
 | --- | --- | --- | --- |
-| 7:00 | Make ferry reservations :calendar: | | ([Reservations]
+| 7:00 | Make ferry reservations :calendar: | | ([Reservations](https://secureapps.wsdot.wa.gov/Ferries/Reservations/Vehicle/default.aspx))
 | 7:00 | Angel of The Winds :alarm_clock: | ([Map](https://g.page/AOTWCasinoresort?share)) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
-(https://secureapps.wsdot.wa.gov/Ferries/Reservations/Vehicle/default.aspx)) |
-| 8:00 | Katie's Kitchen | | [Website](https://www.angelofthewinds.com/dining/katies-kitchen/) |
-| 9:00 | Snow Goose Produce :icecream: _optional_  |	([Map](https://goo.gl/maps/7q15FCnh5jiRBuuDA)) | 					([Yelp](https://www.yelp.com/biz/snow-goose-produce-mount-vernon-2)) |
+| 8:00 | Katie's Kitchen | | ([Website](https://www.angelofthewinds.com/dining/katies-kitchen/)) | 					([Yelp](https://www.yelp.com/biz/snow-goose-produce-mount-vernon-2)) |
 | 10:00 | Peace Arch Historical Park :national_park: |	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-state-park-blaine)) |
 | 12:00 | Peace Arch City Cafe	|	([Map](https://goo.gl/maps/ug8d6y3C4CmM9Sqp6)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-city-cafe-blaine)) |
 | 2:00 | Tesla Supercharger | ([Map](https://goo.gl/maps/MbH7cPgkEhYguamv5)) | ([Yelp](https://www.yelp.com/biz/tesla-supercharger-burlington-burlington)) |
