@@ -55,20 +55,22 @@
 |     |     |     |     |
 | --- | --- | --- | --- |
 | 7:00 | :alarm_clock: |
-| 7:30 | Friday Harbor Ferry :ferry: |	([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) | ([Yelp](https://www.yelp.com/biz/friday-harbor-ferry-terminal-friday-harbor)) |
-| 8:00 | Orcas Island	Ferry :ferry: |	[(Map)](https://goo.gl/maps/4U5Cxu35L97mNG2K7) | ([Yelp](https://www.yelp.com/biz/orcas-island-ferry-terminal-eastsound)) |
-| 9:30 | Orcas Adventures |			([Map](https://goo.gl/maps/HLtCYPHDjYgodPvk7)) | ([Yelp](https://www.yelp.com/biz/moran-state-park-eastsound))
+| 8:00 | Friday Harbor Ferry :ferry: | ([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) | ([Yelp](https://www.yelp.com/biz/friday-harbor-ferry-terminal-friday-harbor)) |
+| 8:30 | Departure |
+| 9:15 | Orcas Island	Ferry :ferry: |	([Map](https://goo.gl/maps/4U5Cxu35L97mNG2K7)) | ([Yelp](https://www.yelp.com/biz/orcas-island-ferry-terminal-eastsound)) |
+| 10:00 | Orcas Adventures | ([Map](https://goo.gl/maps/HLtCYPHDjYgodPvk7)) | ([Yelp](https://www.yelp.com/biz/moran-state-park-eastsound))
 
 ***
 
 |     |     |     |     |
 | --- | --- | --- | --- |
-| 1:30 | Mia’s	| 123 N Beach Rd, Eastsound, WA 98245 |
+| 1:30 | Luna's Cafe & The Three Sisters Bakery	| ([Map](https://goo.gl/maps/DR2WEnz3HDhDN4vP7)) | [Website](https://www.lunas.cafe/) |
 | 3:00 | Orcas Island Historical Museum _optional_ |	([Map](https://goo.gl/maps/4pYsvhhTHaxYBm2c9)) | ([Yelp](https://www.yelp.com/biz/orcas-island-historical-museum-eastsound)) |
 | 5:00 | Ellsworth Storey’s Tower	|	([Map](https://goo.gl/maps/nKpqMytnZ7vqtJTq9)) | ([Yelp](https://www.yelp.com/biz/mount-constitution-eastsound)) |
 | 6:00 | Pizzeria Portofino _optional_	|	([Map](https://goo.gl/maps/LXp19KHNDnWh9d5e8)) | ([Yelp](https://www.yelp.com/biz/pizzeria-portofino-eastsound)) Open 4:00 to 9:00 |
 | 7:00 | Orcas Island Ferry :ferry:	|	[(Map)](https://goo.gl/maps/4U5Cxu35L97mNG2K7) | ([Yelp](https://www.yelp.com/biz/orcas-island-ferry-terminal-eastsound)) |
-| 8:30 | Friday Harbor Ferry :ferry:	|		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) |
+| 7:40 | Departure |
+| 8:20 | Friday Harbor Ferry :ferry:	|		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) |
 | 9:00 | Earthbox Inn & Spa :sleeping: |		([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8)) |
 
 
@@ -78,16 +80,17 @@
 |     |     |     |     |
 | --- | --- | --- | --- |
 | 9:00 | :alarm_clock: |
-| 12:00 | Mystical Mermaid | 270 Spring St, Friday Harbor, WA 98250 |
+| 10:00 | :swimmering_man: |
+| 12:00 | Mystical Mermaid | ([Map](https://goo.gl/maps/d19LpDxsnuH1KnGo6)) | ([Website](https://www.mysticalmermaid.com/)) |
 
 ***
 
 |     |     |     |     |
 | --- | --- | --- | --- |
-| 1:00 | The Whale Museum |		 	62 1st St N, Friday Harbor, WA 98250 |
-| 2:00 | Spring Street Deli |			135 Spring St, Friday Harbor, WA 98250 |
-| 3:00 | San Juan Historical	M _optional_	|	405 Price St, Friday Harbor WA 98250 |
-| 4:00 | Kings Market |				160 Spring St, Friday Harbor, WA 98250 |
+| 1:00 | The Whale Museum | ([Map](https://goo.gl/maps/4aPheVjUJ3HL36L7A))	 |
+| 2:00 | Spring Street Deli | ([Map](https://goo.gl/maps/Vp8xekJYchud4RTbA)) |
+| 3:00 | San Juan Historical Museum _optional_	| ([Map](https://goo.gl/maps/eCTW9hkD4M7RETMJA)) | ([Map](http://www.sjmuseum.org/)) |
+| 4:00 | Kings Market |	([Map](https://goo.gl/maps/LvSpZMY4Cop9NSEv9)) | ([Website](http://www.kings-market.com/)) |
 | 5:00 | Earthbox Inn & Spa	 :sleeping: |	([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8)) |
 
 
