@@ -18,7 +18,7 @@
 | 5:30 | Madison Park Beach |		([Map](https://goo.gl/maps/UC8nb4quUvegz5J59)) | 					([Yelp](https://www.yelp.com/biz/madison-park-beach-seattle-2)) |
 | 6:00 | Scoop Du Jour _optional_ |	([Map](https://goo.gl/maps/jdDehsLHWswRe2mN7)) | 					([Yelp](https://www.yelp.com/biz/scoop-du-jour-ice-creamery-seattle)) |
 | 7:00 | Town Gyro & Burger _optional_ | ([Map](https://goo.gl/maps/qu5iP3qs5pJQBb2s5)) | 					([Yelp](https://www.yelp.com/biz/town-gyro-and-burger-snohomish)) Closes at 8:30 |
-| 8:00 | Katie's Kitchen _optional | | [Website](https://www.angelofthewinds.com/dining/katies-kitchen/) 24hr _Just in case we are really late_ |
+| 8:00 | Katie's Kitchen _optional | | ([Website](https://www.angelofthewinds.com/dining/katies-kitchen/)) _24hr Just in case we are really late_ |
 | 9:00 | Angel of The Winds :sleeping: | ([Map](https://g.page/AOTWCasinoresort?share)) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
 
 ## Day 2 - Th, June 11th
