@@ -98,7 +98,7 @@ Drive around the island.
 
 ## Day 6 - Mo, June 15th
 
-Lucia may be in car while kids run around Fort Casey. Packing and un packing was a lot of work
+Lucia may be in car while kids run around Fort Casey. Packing and un packing was a lot of work. Lucia drives from Port Townsend to Bremerton
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -106,17 +106,17 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 | 8:00  | Ferry Reservations x 2 |  | ([Reservations](https://secureapps.wsdot.wa.gov/ferries/reservations/Vehicle/SailingSchedule.aspx)) |
 | 9:00  | The Bean Cafe | ([Map](https://goo.gl/maps/TD72wS27Yxt2UjVGA)) | ([Yelp](https://www.yelp.com/biz/the-bean-cafe-friday-harbor-2)) | Like to do in 1/2 hour, but there is a lot of stuff to pack |
 | 10:30 | Friday Harbor Ferry :ferry: |		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) |
-| 11:05 | Departure |
-| 12:00 | Anacortes Ferry Terminal :ferry: | ([Map](https://goo.gl/maps/fToExBDbQYDRjpBq9)) | ([Yelp](https://www.yelp.com/biz/anacortes-ferry-terminal-anacortes)) | Might be a good idea to get some food to go as we cross the island. |
+| 11:00 | Departure  :ferry: _exact_ |  |
+| 12:05 | Anacortes Ferry Terminal :ferry: _exact_ | ([Map](https://goo.gl/maps/fToExBDbQYDRjpBq9)) | ([Yelp](https://www.yelp.com/biz/anacortes-ferry-terminal-anacortes)) | Might be a good idea to get some food to go as we cross the island. |
 | 1:00 | Arby's _optional_	| ([Map](https://goo.gl/maps/VKM75kXwnuWVWwxq5)) | 
-| 1:00 | Fort Casey State Park _optional_	| ([Map](https://goo.gl/maps/Jj6dhuQqwiFfhCpY6)) | ([Yelp](https://www.yelp.com/biz/fort-casey-historical-state-park-coupeville)) | Looks just like Call of Duty. Let AP and AP run around |
-| 2:15 | Coupeville Ferry Dock	| ([Map](https://goo.gl/maps/Tp2RtuwQMFjemwA57)) | ([Yelp](https://www.yelp.com/biz/washington-state-ferries-keystone-coupeville)) | 
-| 2:45 | Port Townsend Terminal	| ([Map](https://goo.gl/maps/qLayg1utSxbti6bn6)) | ([Yelp](https://www.yelp.com/biz/washington-state-ferries-port-townsend)) |
-| 3:00 | Jefferson County Historical Society &amp; Museum | ([Map](https://goo.gl/maps/pV4kgNPXicfB7VD16)) | ([Yelp](https://www.yelp.com/biz/jefferson-county-historical-society-and-museum-port-townsend)) | Long walk for Lucia. At time of writing, closes at 4:00. I want to show jail |
-| 4:00 | Dogs-a-Foot		| ([Map](https://goo.gl/maps/CAXTvSbDJ3R44D5h8)) | ([Yelp](https://www.yelp.com/biz/dogs-a-foot-port-townsend-3)) | At time of writing, closes at 4:00. Waterfront Pizza is nearby and it closes at 8:00 |
-| 6:00 | Waterfront Pizza		| ([Map](https://goo.gl/maps/CAXTvSbDJ3R44D5h8)) | ([Yelp](https://www.yelp.com/biz/waterfront-pizza-port-townsend)) | Is a little expensive for pizza  |
-| 7:00 | Scoops & Bites _Optional_ | ([Map](https://goo.gl/maps/G39TMQdRXg3W58yX9)) | ([Yelp](https://www.yelp.com/biz/scoops-and-bites-bremerton)) | Not in the hotel building, but in the next one over, there are a Starbucks, Subway, Scoops &amp; Bites / Stone Cold, and a Tacos Del Mar. Nearby is Kama'Aina Grill (Hawaiian) |
-| 8:00 | Hampton Inn & Suites  :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) | ([Yelp](https://www.yelp.com/biz/hampton-inn-and-suites-bremerton-bremerton)) |
+| 2:00 | Fort Casey State Park _optional_	| ([Map](https://goo.gl/maps/Jj6dhuQqwiFfhCpY6)) | ([Yelp](https://www.yelp.com/biz/fort-casey-historical-state-park-coupeville)) | Looks just like Call of Duty. Let AP and AP run around |
+| 3:10 | Coupeville Ferry Dock	| ([Map](https://goo.gl/maps/Tp2RtuwQMFjemwA57)) | ([Yelp](https://www.yelp.com/biz/washington-state-ferries-keystone-coupeville)) | 
+| 3:30 | Departure  :ferry: _exact_ |  |
+| 4:00 | Port Townsend Terminal	| ([Map](https://goo.gl/maps/qLayg1utSxbti6bn6)) | ([Yelp](https://www.yelp.com/biz/washington-state-ferries-port-townsend)) |
+| 4:15 | Jefferson County Historical Society &amp; Museum | ([Map](https://goo.gl/maps/pV4kgNPXicfB7VD16)) | ([Yelp](https://www.yelp.com/biz/jefferson-county-historical-society-and-museum-port-townsend)) | Long walk for Lucia. At time of writing, closes at 4:00. I want to show jail. Likely to see out side of building |
+| 4:30 | Elevated Ice Cream | ([Map](https://goo.gl/maps/zcvoMXDvYgsMCMu47)) | ([Yelp](https://www.yelp.com/biz/elevated-ice-cream-co-and-candy-shop-port-townsend)) | :restroom: |
+| 6:00 | Waterfront Pizza		| ([Map](https://goo.gl/maps/CAXTvSbDJ3R44D5h8)) | ([Yelp](https://www.yelp.com/biz/waterfront-pizza-port-townsend)) | :restroom: Is a little expensive for pizza. Phones on wall is cool  |
+| 8:00 | Hampton Inn & Suites  :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) | ([Yelp](https://www.yelp.com/biz/hampton-inn-and-suites-bremerton-bremerton)) | Port Townsend to Bremerton: 50 miles / 1 hour 15 min |
 
 
 ## Day 7 - Tu, June 16th
@@ -135,6 +135,7 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 | 4:30 | Space Needle	|	([Map](https://goo.gl/maps/74J6JsCvkeG2YmsC7)) | 					([Yelp](https://www.yelp.com/biz/space-needle-seattle)) ([Website](https://www.spaceneedle.com/)) |
 | 6:00 | Food |
 | 7:00 | Seattle Ferry Terminal |	801 Alaskan Way, Seattle, WA 98104 |
+| 8:00 | Scoops & Bites _Optional_ | ([Map](https://goo.gl/maps/G39TMQdRXg3W58yX9)) | ([Yelp](https://www.yelp.com/biz/scoops-and-bites-bremerton)) | Not in the hotel building, but in the next one over, there are a Starbucks, Subway, Scoops &amp; Bites / Stone Cold, and a Tacos Del Mar. Nearby is Kama'Aina Grill (Hawaiian) |
 | 8:30 | Hampton Inn & Suites  :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
 ## Day 8 - We, June 17th
