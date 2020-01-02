@@ -150,6 +150,8 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 | 4:30 |Overlook - Victoria, BC _optional_ | :national_park: | ([Map](https://goo.gl/maps/ZfJisdKqi56VWkeRA)) | ([Google Photos](https://www.google.com/maps/place/Overlook+-+Victoria+B.C,+M.T+Douglas,+dungeness+Wildlife+refugee/@48.0138283,-123.3730116,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ%3Dw360-h170-k-no!7i4032!8i1908!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548fb58cbb28db05:0x7742fa386f73cc53!8m2!3d48.0139058!4d-123.3729297)
 | 5:00 | Coyote BBQ Pub _optional_ | :poultry_leg:  |	([Map](https://g.page/coyotebbqpub?share)) | 					([Yelp](https://www.yelp.com/biz/coyote-bbq-pub-port-angeles))	_Closed Mo, Tu_ |
 | 6:00 | Port Angeles City Pier	|  |	([Map](https://goo.gl/maps/LYHuMKbJ5VSSWkYu5)) | ([Yelp](https://www.yelp.com/biz/city-pier-port-angeles)) |
+
+| 7:00 | Noah's Ark Restaurant | :hamburger: |
 | 8:00 | Hampton Inn & Suites |  :sleeping: | ([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 
 
