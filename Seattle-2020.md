@@ -128,10 +128,10 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 | 11:00 | Food |
 | 12:00 | Argosy Cruises |	:ship: |	([Map](https://goo.gl/maps/smof4bQAe1exnrwr9)) | ([Website](https://www.argosycruises.com/)) |
 | 3:30 | Argosy Cruises | :ship:	| ([Map](https://goo.gl/maps/4u3cnVM1RVqmFjXUA)) | ([Website](https://www.argosycruises.com/)) |
-| 4:00 | Westlake Center | :light_rail:	|	400 Pine St, Seattle, WA 98101 |
+| 4:00 | Westlake Center | :light_rail:	| ([Map](https://goo.gl/maps/HTkQVkpfULxfXYb6A)) |
 | 4:30 | Space Needle	| :monorail: |	([Map](https://goo.gl/maps/74J6JsCvkeG2YmsC7)) | 					([Yelp](https://www.yelp.com/biz/space-needle-seattle)) ([Website](https://www.spaceneedle.com/)) |
 | 6:00 | Food |
-| 7:00 | Seattle Ferry Terminal | :ferry:	| 801 Alaskan Way, Seattle, WA 98104 |
+| 7:00 | Seattle Ferry Terminal | :ferry:	| ([Map](https://goo.gl/maps/oj46LQf42FoBe37R6)) |
 | 8:00 | Scoops & Bites _Optional_ | :ice_cream: | ([Map](https://goo.gl/maps/G39TMQdRXg3W58yX9)) | ([Yelp](https://www.yelp.com/biz/scoops-and-bites-bremerton)) | Not in the hotel building, but in the next one over, there are a Starbucks, Subway, Scoops &amp; Bites / Stone Cold, and a Tacos Del Mar. Nearby is Kama'Aina Grill (Hawaiian) |
 | 8:30 | Hampton Inn & Suites | :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
@@ -139,7 +139,7 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
-| 8:00 | :alarm_clock: |
+| 8:00 | Hampton Inn & Suites | :alarm_clock: |
 | 10:00 | Port Gamble Historic _optional_ |	| ([Map](https://goo.gl/maps/y9EQfsMJWkEf8LfP6)) | 				([Yelp](https://www.yelp.com/biz/port-gamble-museum-port-gamble)) ([Website](http://www.portgamble.com/museum)) | Open only Fri, Sat, Sun. Look at town |
 | 12:00 | Black Bear Diner | :bread:	| ([Map](https://goo.gl/maps/S2xNxd5QX6Ast4MP9)) | ([Yelp](https://www.yelp.com/biz/black-bear-diner-sequim)) |
 | 12:00 | Telsa Supercharger | :battery:	| ([Map](https://goo.gl/maps/UX12RY1QjzwrUSWi9)) | (No Yelp) |
@@ -148,25 +148,26 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 | 3:00 | Hurricane Ridge Visitors | :national_park: |	([Map](https://g.page/hurricane-ridge?share)) | ([Yelp](https://www.yelp.com/biz/hurricane-ridge-visitor-center-port-angeles)) |
 | 4:00 | Morse Creek Overlook | :national_park: |	([Map](https://goo.gl/maps/gzBA4q86dkfLxWBF6)) | ([Google Photos](https://www.google.com/maps/place/Morse+Creek+Overlook/@48.0125112,-123.3712433,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipNZ2B4sTGJtjFk_LqFWhiePkc8KP1-wbfNwpd9B!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipNZ2B4sTGJtjFk_LqFWhiePkc8KP1-wbfNwpd9B%3Dw213-h120-k-no!7i5312!8i2988!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548fb5c33d5031ad:0xe078cc8fa4532287!8m2!3d48.0125116!4d-123.3712426))
 | 4:30 |Overlook - Victoria, BC _optional_ | :national_park: | ([Map](https://goo.gl/maps/ZfJisdKqi56VWkeRA)) | ([Google Photos](https://www.google.com/maps/place/Overlook+-+Victoria+B.C,+M.T+Douglas,+dungeness+Wildlife+refugee/@48.0138283,-123.3730116,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ%3Dw360-h170-k-no!7i4032!8i1908!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548fb58cbb28db05:0x7742fa386f73cc53!8m2!3d48.0139058!4d-123.3729297)
-| 5:00 | Coyote BBQ Pub _optional_ | :poultry_leg:  |	([Map](https://g.page/coyotebbqpub?share)) | 					([Yelp](https://www.yelp.com/biz/coyote-bbq-pub-port-angeles))	_Closed Mo, Tu_ |
-| 6:00 | Port Angeles City Pier	|  |	([Map](https://goo.gl/maps/LYHuMKbJ5VSSWkYu5)) | ([Yelp](https://www.yelp.com/biz/city-pier-port-angeles)) |
-
 | 7:00 | Noah's Ark Restaurant | :hamburger: |
 | 8:00 | Hampton Inn & Suites |  :sleeping: | ([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 
 
 ## Day 9 - Th, June 18th
 
+Day Lucia can skip
+
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
-| 8:00 | :alarm_clock: |
-| 9:30 | Seattle Ferry Terminal | :ferry: |	801 Alaskan Way, Seattle, WA 98104
+| 8:00 | Hampton Inn & Suites | :alarm_clock: |
+| 8:15 | Bremerton Ferry Terminal | :ferry: |
+| 8:45 | Leave Bremerton _exact_ | :ferry: |
+| 9:45 | Seattle Ferry Terminal | :ferry: |	([Map](https://goo.gl/maps/uBQVbmMehU1HTz8q6)) |
 | 11:00 | Klondike Gold Rush National Historic Park | :national_park: | ([Map](https://goo.gl/maps/juq9HJfnjb9HY6gLA)) | ([Yelp](https://www.yelp.com/biz/klondike-gold-rush-national-historical-park-seattle-unit-seattle)) |
 | 1:00 | Pecos Pit Bar-B-Que | :poultry_leg:	| ([Map](https://goo.gl/maps/WR8gn8VAAnhVS8yh6)) | ([Yelp](https://www.yelp.com/biz/pecos-pit-bar-b-que-seattle-3))|
 | 2:00 | Living Computers Museum + Labs | :office: |	([Map](https://goo.gl/maps/k2oDjq3Ud2JHmtPq9)) | ([Yelp](https://www.yelp.com/biz/living-computers-museum-labs-seattle)) ([Website](https://www.livingcomputers.org/)) _Closed: Mo Tu_ |
 | 5:00 | Starbucks Reserve  _optional_ | :coffee: | [Map](https://goo.gl/maps/SVB4iovcivpzQbq2A) ([Yelp](https://www.yelp.com/biz/starbucks-seattle-397)) |
 | 6:00 | Molly Moon’s Homemade _optional_ | :ice_cream: |	[Map](https://goo.gl/maps/p67MyCZwccuyEe1x9) | ([Yelp](https://www.yelp.com/biz/molly-moons-homemade-ice-cream-seattle-3)) |
-| 7:00 | Seattle Ferry Terminal | :ferry: |	801 Alaskan Way, Seattle, WA 98104 |
+| 7:00 | Seattle Ferry Terminal | :ferry: |	([Map](https://goo.gl/maps/oj46LQf42FoBe37R6)) |
 | 8:30 | Hampton Inn & Suites | :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
 
