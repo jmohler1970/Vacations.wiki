@@ -1,4 +1,4 @@
-## Day 1 - We, June 10th
+## Day 1 - We, June 3rd
 
 Lucia: Overall not asking for any extra walking, but just getting through the airports will be walking
 
@@ -18,11 +18,12 @@ Lucia: Overall not asking for any extra walking, but just getting through the ai
 | 5:30 | Colman Beach |	|		([Map](https://goo.gl/maps/y9UkRZJGuKF87rsU7)) | 					([Yelp](https://www.yelp.com/biz/colman-park-seattle)) | :restroom: likely inside of Starbucks. Same one you just past  |
 | 5:30 | Madison Park Beach |		| ([Map](https://goo.gl/maps/UC8nb4quUvegz5J59)) | 					([Yelp](https://www.yelp.com/biz/madison-park-beach-seattle-2)) | Last chance to walk near the lake, ever. |
 | 6:00 | Scoop Du Jour _optional_ | :ice_cream:	 | ([Map](https://goo.gl/maps/jdDehsLHWswRe2mN7)) | 					([Yelp](https://www.yelp.com/biz/scoop-du-jour-ice-creamery-seattle)) | :restroom: |
-| 7:00 | Town Gyro & Burger _optional_ | :hamburger: | ([Map](https://goo.gl/maps/qu5iP3qs5pJQBb2s5)) | 					([Yelp](https://www.yelp.com/biz/town-gyro-and-burger-snohomish)) Closes at 8:30 | Going on WA-9 only makes sense if I-5 is crowded. |
+| 7:00 | Town Gyro & Burger _optional_ | :hamburger: | ([Map](https://goo.gl/maps/qu5iP3qs5pJQBb2s5)) | 					([Yelp](https://www.yelp.com/biz/town-gyro-and-burger-snohomish)) | Going on WA-9 only makes sense if I-5 is crowded. _Closes at 8:30_  |
 | 8:00 | Katie's Kitchen _optional_ | :hotel: | | ([Website](https://www.angelofthewinds.com/dining/katies-kitchen/)) | 24hr Just in case we are really late |
+| 8:45 | | | | I-5 north | Exit 210 - 236th St. NE turn right | 
 | 9:00 | Angel of The Winds | :sleeping: | ([Map](https://g.page/AOTWCasinoresort?share)) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
 
-## Day 2 - Th, June 11th
+## Day 2 - Th, June 4th
 
 Lucia drive day. The big walk will be to the border monument
 
@@ -31,8 +32,10 @@ Lucia drive day. The big walk will be to the border monument
 | 7:00 | Angel of The Winds | :alarm_clock: | ([Map](https://g.page/AOTWCasinoresort?share)) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
 | 8:00 | Katie's Kitchen | :fried_egg: | | ([Website](https://www.angelofthewinds.com/dining/katies-kitchen/)) | 					([Yelp](https://www.yelp.com/biz/snow-goose-produce-mount-vernon-2)) |
 | 9:00 | Angel of The Winds _departure_ | :hotel: | ([Map](https://g.page/AOTWCasinoresort?share)) | Peace Arch is 70 miles / 1h 10 min |
+| 9:45 | | | I-5 north | Exit 274 - Peace Portal Drive turn right |
 | 10:00 | Peace Arch Historical Park | :national_park: |	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-state-park-blaine)) | Exit 274 :restroom: Priority on Lucia walking. 0.1 mile is America's kitchen meeting hall. Restroom and benches to sit is 0.2 mile. End of paved trail 0.3 Monument is at 0.4  |
 | 12:00 | Peace Arch City Cafe	| :hamburger: |	([Map](https://goo.gl/maps/ug8d6y3C4CmM9Sqp6)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-city-cafe-blaine)) |
+| 1:45 | | | I-5 south | Exit 232 - Cook Road turn left |
 | 2:00 | Tesla Supercharger | :battery: | ([Map](https://goo.gl/maps/MbH7cPgkEhYguamv5)) | ([Yelp](https://www.yelp.com/biz/tesla-supercharger-burlington-burlington)) | Car should have 100 miles of range. Jack-in-the-Box is there for :restroom: |
 | 2:30 | Faithland Growers | :ice_cream: | ([Map](https://goo.gl/maps/VBTd22ghfPhtEKwNA)) | |
 | 3:30 | Deception Pass Bridge | :national_park: | ([Map](https://goo.gl/maps/1UseDACGETJ91uFg8)) | ([Yelp](https://www.yelp.com/biz/deception-pass-bridge-anacortes)) | Go over bridges to paid parking lot, to kiosk and :restroom: |
@@ -42,7 +45,7 @@ Lucia drive day. The big walk will be to the border monument
 | 8:00 | Earthbox Inn & Spa | :sleeping: | ([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8)) | ([Yelp](https://www.yelp.com/biz/earthbox-inn-and-spa-friday-harbor)) |
 
 
-## Day 3 - Fr, June 12th
+## Day 3 - Fr, June 5th
 
 Lucia does not have any walking expeditions but it does have kayaking. The museum is close to whatever restaurant we will eat at
 
@@ -64,7 +67,7 @@ Lucia does not have any walking expeditions but it does have kayaking. The museu
 
 
 
-## Day 4 - Sa, June 13th
+## Day 4 - Sa, June 6th
 
 Lucia walk down the cities street can back up. Whale Museum is at bottom. Minimal drive day
 
@@ -79,7 +82,7 @@ Lucia walk down the cities street can back up. Whale Museum is at bottom. Minima
 | 5:00 | Earthbox Inn & Spa |	 :sleeping: |	([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8)) |
 
 
-## Day 5 - Su, June 14th
+## Day 5 - Su, June 7th
 
 Drive around the island.
 
@@ -94,7 +97,7 @@ Drive around the island.
 | 4:30 | English Camp, San Juan | :national_park: |	([Map](https://goo.gl/maps/ZzSBFJ58W6SEEdNw5)) | | Backtracking |
 | 7:00 | Earthbox Inn & Spa | :sleeping: |	([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8)) |
 
-## Day 6 - Mo, June 15th
+## Day 6 - Mo, June 8th
 
 Lucia may be in car while kids run around Fort Casey. Packing and un packing was a lot of work. Lucia drives from Port Townsend to Bremerton
 
@@ -116,7 +119,7 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 | 8:00 | Hampton Inn & Suites |  :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) | ([Yelp](https://www.yelp.com/biz/hampton-inn-and-suites-bremerton-bremerton)) | Port Townsend to Bremerton: 50 miles / 1 hour 15 min |
 
 
-## Day 7 - Tu, June 16th
+## Day 7 - Tu, June 9th
 
 |     |     |     |     |
 | --- | --- | --- | --- |
@@ -135,7 +138,7 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 | 8:00 | Scoops & Bites _Optional_ | :ice_cream: | ([Map](https://goo.gl/maps/G39TMQdRXg3W58yX9)) | ([Yelp](https://www.yelp.com/biz/scoops-and-bites-bremerton)) | Not in the hotel building, but in the next one over, there are a Starbucks, Subway, Scoops &amp; Bites / Stone Cold, and a Tacos Del Mar. Nearby is Kama'Aina Grill (Hawaiian) |
 | 8:30 | Hampton Inn & Suites | :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
-## Day 8 - We, June 17th
+## Day 8 - We, June 10th
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -152,7 +155,7 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 | 8:00 | Hampton Inn & Suites |  :sleeping: | ([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 
 
-## Day 9 - Th, June 18th
+## Day 9 - Th, June 11th
 
 Day Lucia can skip
 
@@ -171,7 +174,7 @@ Day Lucia can skip
 | 8:30 | Hampton Inn & Suites | :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
 
-## Day 10 - Fr, June 19th
+## Day 10 - Fr, June 12th
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
