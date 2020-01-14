@@ -9,7 +9,7 @@ Lucia: Overall not asking for any extra walking, but just getting through the ai
 | 9:00 | Long Beach Airport Municipal | :airplane: | |  |
 | 9:30 | Eat | | | |
 | 11:10 | JetBlue 2506 _Departure_ | | | | Airbus A320 |
-| 1:51 | Seattle-Tacoma Int'l Airport | :airplane: |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) |
+| 1:51 | Seattle-Tacoma Int'l Airport | :airplane: |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) | | Gate S7 |
 | 2:30 | WalMart _optional_	      | :department_store: |	([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7)) | | ([Chairs Available](https://www.walmart.com/store/2516/renton-wa/search?query=chair)) |
 | 3:00 | Bent Burgers | :hamburger: | ([Map](https://goo.gl/maps/PH9dZSuvU3kb9KWUA)) | ([Website](https://www.bentburgers.com/)) ([Yelp](https://www.yelp.com/biz/bent-burgers-seattle)) | Agent X Burger |
 | 4:00 | Seward Park | :national_park:  | ([Map](https://goo.gl/maps/3i275uvaTkXExTJT6)) |  					([Yelp](https://www.yelp.com/biz/seward-park-seattle-3)) | Recommend heading back to Bent Burger for :restroom: |
