@@ -20,7 +20,7 @@ Why this might be better than long version:
 | 1:51 | Seattle-Tacoma Int'l Airport | :airplane: |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) | | Gate S7 |
 | 2:30 | North I-405 |
 | 2:55 | Continue I-405 | | | | Exit 26 - WA-527 Bothell Mill Creek. Left at end of ramp |
-| 3:30 | Zeeks Pizza | :pizza: | ([Map](https://g.page/zeekspizzabothell?share)) | | |
+| 3:30 | Zeeks Pizza | :pizza: | ([Map](https://g.page/zeekspizzabothell?share)) ([Directions](https://www.google.com/maps/dir/Seattle-Tacoma+International+Airport+(SEA),+International+Boulevard,+Seattle,+WA/Zeeks+Pizza,+228th+Street+Southeast,+Bothell,+WA/@47.6372307,-122.3998541,11z/am=t/data=!4m14!4m13!1m5!1m1!1s0x5490435542eafefd:0x99d3d9c4c7dc37b7!2m2!1d-122.3088165!2d47.4502499!1m5!1m1!1s0x54900f0703f1d029:0x1487251f549ae6e4!2m2!1d-122.2119575!2d47.7917171!3e0)) | | |
 | 4:30 | Menchie's Frozen Yogurt | :icecream: | | | Don't forget Yogurtland clone |
 | 6:00 | Angel of The Winds | :sleeping: | ([Map](https://g.page/AOTWCasinoresort?share)) ([Directions](https://goo.gl/maps/Q5JAQyDcmH2b3ac88)) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
 
