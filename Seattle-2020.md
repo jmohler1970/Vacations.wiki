@@ -18,9 +18,11 @@ Why this might be better than long version:
 | 9:30 | Eat | | | |
 | 11:10 | JetBlue 2506 _Departure_ | | | | Airbus A320 |
 | 1:51 | Seattle-Tacoma Int'l Airport | :airplane: |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) | | Gate S7 |
-| 3:00 | Zeeks Pizza | :pizza: | ([Map](https://g.page/zeekspizzabothell?share)) | | |
-| 4:00 | Menchie's Frozen Yogurt | :icecream: | | | Don't forget Yogurtland clone |
-| 5:00 | Angel of The Winds | :sleeping: | ([Map](https://g.page/AOTWCasinoresort?share)) ([Directions](https://goo.gl/maps/Q5JAQyDcmH2b3ac88)) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
+| 2:30 | North I-405 |
+| 2:55 | Continue I-405 | | | | Exit 26 - WA-527 Bothell Mill Creek. Left at end of ramp |
+| 3:30 | Zeeks Pizza | :pizza: | ([Map](https://g.page/zeekspizzabothell?share)) | | |
+| 4:30 | Menchie's Frozen Yogurt | :icecream: | | | Don't forget Yogurtland clone |
+| 6:00 | Angel of The Winds | :sleeping: | ([Map](https://g.page/AOTWCasinoresort?share)) ([Directions](https://goo.gl/maps/Q5JAQyDcmH2b3ac88)) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
 
 ## Day 1 - We, June 3rd (Long Version)
 
