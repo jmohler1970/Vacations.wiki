@@ -1,4 +1,27 @@
-## Day 1 - We, June 3rd
+## Day 1 - We, June 3rd (Short Version)
+
+Why this might be better than long version:
+
+* Avoids rush hour traffic. Especially in Bellevue
+* Getting on I-90 during rush hour is particularly hard
+* WA-9 is in rural area very fast
+* Seattle looks spectacular when approached by ferry
+* There are plenty more days to do lots of stuff
+* Day 2 has fancy ice cream anyway
+
+
+|     |     |     |     |     |     |
+| --- | --- | --- | --- | --- | --- |
+| 7:30 | Fullerton, Buena Park | :alarm_clock: | | |
+| 8:00 | Pick up Lucia, Andrew, Adrian | :taxi: | | | Call Uber |
+| 9:00 | Long Beach Airport Municipal | :airplane: | |  |
+| 9:30 | Eat | | | |
+| 11:10 | JetBlue 2506 _Departure_ | | | | Airbus A320 |
+| 1:51 | Seattle-Tacoma Int'l Airport | :airplane: |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) | | Gate S7 |
+| 3:00 | Zeeks Pizza | :pizza: | ([Map](https://g.page/zeekspizzabothell?share)) | | |
+| 5:00 | Angel of The Winds | :sleeping: | ([Map](https://g.page/AOTWCasinoresort?share)) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
+
+## Day 1 - We, June 3rd (Long Version)
 
 Lucia: Overall not asking for any extra walking, but just getting through the airports will be walking
 
@@ -32,13 +55,18 @@ Lucia drive day. The big walk will be to the border monument
 | 7:00 | Angel of The Winds | :alarm_clock: | ([Map](https://g.page/AOTWCasinoresort?share)) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
 | 8:00 | Katie's Kitchen | :fried_egg: | | ([Website](https://www.angelofthewinds.com/dining/katies-kitchen/)) | 					([Yelp](https://www.yelp.com/biz/snow-goose-produce-mount-vernon-2)) |
 | 9:00 | Angel of The Winds _departure_ | :hotel: | ([Map](https://g.page/AOTWCasinoresort?share)) | Peace Arch is 70 miles / 1h 10 min |
-| 9:45 | | | I-5 north | Exit 274 - Peace Portal Drive turn right |
+| 9:05 | | | Join I-5 north | Start :octocat: |
+| 9:45 | | | Continue I-5 north | Exit 274 - Peace Portal Drive turn right. End :octocat: |
 | 10:00 | Peace Arch Historical Park | :national_park: |	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-state-park-blaine)) | Exit 274 :restroom: Priority on Lucia walking. 0.1 mile is America's kitchen meeting hall. Restroom and benches to sit is 0.2 mile. End of paved trail 0.3 Monument is at 0.4  |
 | 12:00 | Peace Arch City Cafe	| :hamburger: |	([Map](https://goo.gl/maps/ug8d6y3C4CmM9Sqp6)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-city-cafe-blaine)) |
-| 1:45 | | | I-5 south | Exit 232 - Cook Road turn left |
+| 1:00 | | | Join I-5 south | Start reverse :octocat: |
+| 1:45 | | | End I-5 south | Exit 232 - Cook Road turn left. End reverse :octocat: |
 | 2:00 | Tesla Supercharger | :battery: | ([Map](https://goo.gl/maps/MbH7cPgkEhYguamv5)) | ([Yelp](https://www.yelp.com/biz/tesla-supercharger-burlington-burlington)) | Car should have 100 miles of range. Jack-in-the-Box is there for :restroom: |
+| 2:05 | | | | Start reverse :octocat: |
 | 2:30 | Faithland Growers | :ice_cream: | ([Map](https://goo.gl/maps/VBTd22ghfPhtEKwNA)) | |
-| 3:30 | Deception Pass Bridge | :national_park: | ([Map](https://goo.gl/maps/1UseDACGETJ91uFg8)) | ([Yelp](https://www.yelp.com/biz/deception-pass-bridge-anacortes)) | Go over bridges to paid parking lot, to kiosk and :restroom: |
+| 3:15 | Deception Pass Bridge | :national_park: | ([Map](https://goo.gl/maps/1UseDACGETJ91uFg8)) | ([Yelp](https://www.yelp.com/biz/deception-pass-bridge-anacortes)) | Go over bridges to paid parking lot, to kiosk and :restroom: End reverse :octocat: |
+| 3:30 | | | | Start :octocat: |
+| 3:40 | | | | Turn left at Rosario Road. End :octocat: |
 | 4:00 | Anacortez Ferry Terminal | :ferry: | ([Map](https://goo.gl/maps/fToExBDbQYDRjpBq9)) | ([Yelp](https://www.yelp.com/biz/anacortes-ferry-terminal-anacortes)) | :restroom: and food at terminal |
 | 6:00 | Friday Harbor Ferry | :ferry: | ([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) | ([Schedules](https://www.wsdot.com/ferries/schedule/)) [(Yelp)](https://www.yelp.com/biz/friday-harbor-ferry-terminal-friday-harbor) |
 | 7:00 | Van Go’s Pizza	 | :pizza:              | ([Map](https://g.page/vangopizza?share)) | ([Yelp](https://www.yelp.com/biz/van-gos-pizza-friday-harbor)) Closes at 8:00 |
@@ -121,41 +149,25 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 
 ## Day 7 - Tu, June 9th
 
-|     |     |     |     |
-| --- | --- | --- | --- |
+|     |     |     |     |     |    
+| --- | --- | --- | --- | --- |
 | 7:00 | Hampton Inn & Suites | :alarm_clock: |
 | 8:15 | Bremerton Ferry Terminal | :ferry: |
-| 8:45 | Leave Bremerton _exact_ | :ferry: |
-| 9:45 | Seattle Ferry Terminal | :ferry: |	([Map](https://goo.gl/maps/uBQVbmMehU1HTz8q6)) |
+| 8:45 | Leave Bremerton _exact_ | :ferry: | | Start :octocat: |
+| 9:45 | Seattle Ferry Terminal | :ferry: |	([Map](https://goo.gl/maps/uBQVbmMehU1HTz8q6)) | End :octocat: |
 | 10:30 | The Seattle Great Wheel | :ferris_wheel: |	([Map](https://goo.gl/maps/dFUuFVyrXVsFBqwc9)) | ([Website](http://seattlegreatwheel.com/)) |
 | 11:00 | Food |
-| 12:00 | Argosy Cruises |	:ship: |	([Map](https://goo.gl/maps/smof4bQAe1exnrwr9)) | ([Website](https://www.argosycruises.com/)) |
-| 3:30 | Argosy Cruises | :ship:	| ([Map](https://goo.gl/maps/4u3cnVM1RVqmFjXUA)) | ([Website](https://www.argosycruises.com/)) |
-| 4:00 | Westlake Center | :light_rail:	| ([Map](https://goo.gl/maps/HTkQVkpfULxfXYb6A)) |
+| 12:00 | Argosy Cruises |	:ship: |	([Map](https://goo.gl/maps/smof4bQAe1exnrwr9)) | ([Website](https://www.argosycruises.com/)) | Start :octocat: |
+| 3:30 | Argosy Cruises | :ship:	| ([Map](https://goo.gl/maps/4u3cnVM1RVqmFjXUA)) | ([Website](https://www.argosycruises.com/)) | End :octocat: |
+| 4:00 | Westlake Center | :light_rail:	| ([Map](https://goo.gl/maps/HTkQVkpfULxfXYb6A)) | This is a short walk to station. A segment is :octocat: |
 | 4:30 | Space Needle	| :monorail: |	([Map](https://goo.gl/maps/74J6JsCvkeG2YmsC7)) | 					([Yelp](https://www.yelp.com/biz/space-needle-seattle)) ([Website](https://www.spaceneedle.com/)) |
 | 6:00 | Food |
-| 7:00 | Seattle Ferry Terminal | :ferry:	| ([Map](https://goo.gl/maps/oj46LQf42FoBe37R6)) |
-| 8:00 | Scoops & Bites _Optional_ | :ice_cream: | ([Map](https://goo.gl/maps/G39TMQdRXg3W58yX9)) | ([Yelp](https://www.yelp.com/biz/scoops-and-bites-bremerton)) | Not in the hotel building, but in the next one over, there are a Starbucks, Subway, Scoops &amp; Bites / Stone Cold, and a Tacos Del Mar. Nearby is Kama'Aina Grill (Hawaiian) |
-| 8:30 | Hampton Inn & Suites | :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
+| 7:00 | Seattle Ferry Terminal | :ferry:	| ([Map](https://goo.gl/maps/oj46LQf42FoBe37R6)) | Start :octocat: |
+| 8:00 | Bremerton Ferry Terminal | :ferry: | | End :octocat: | 
+| 8:15 | Scoops & Bites _Optional_ | :ice_cream: | ([Map](https://goo.gl/maps/G39TMQdRXg3W58yX9)) | ([Yelp](https://www.yelp.com/biz/scoops-and-bites-bremerton)) | Not in the hotel building, but in the next one over, there are a Starbucks, Subway, Scoops &amp; Bites / Stone Cold, and a Tacos Del Mar. Nearby is Kama'Aina Grill (Hawaiian) |
+| 9:00 | Hampton Inn & Suites | :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
-## Day 8 - We, June 10th
-
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
-| 8:00 | Hampton Inn & Suites | :alarm_clock: |
-| 10:00 | Port Gamble Historic _optional_ |	| ([Map](https://goo.gl/maps/y9EQfsMJWkEf8LfP6)) | 				([Yelp](https://www.yelp.com/biz/port-gamble-museum-port-gamble)) ([Website](http://www.portgamble.com/museum)) | Open only Fri, Sat, Sun. Look at town |
-| 12:00 | Black Bear Diner | :bread:	| ([Map](https://goo.gl/maps/S2xNxd5QX6Ast4MP9)) | ([Yelp](https://www.yelp.com/biz/black-bear-diner-sequim)) |
-| 12:00 | Telsa Supercharger | :battery:	| ([Map](https://goo.gl/maps/UX12RY1QjzwrUSWi9)) | (No Yelp) |
-| 2:00 | Glines Canyon Dam Spillway Overlook | :evergreen_tree:	| ([Map](https://goo.gl/maps/Zt6eDtThqpp5e8SM6)) | 						([Google Photos](https://www.google.com/maps/place/Glines+Canyon+Dam+Spillway+Overlook/@48.0023681,-123.600155,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipObGxbBkOASfxcfrLyfSWKSPQOk6n5Phhco3QR8!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipObGxbBkOASfxcfrLyfSWKSPQOk6n5Phhco3QR8%3Dw140-h248-k-no!7i2268!8i4032!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548e4c76705ae197:0x7c21c3c20b2da08!8m2!3d48.0023683!4d-123.6001557)) |
-| 2:30 | Madison Falls Trailhead | :national_park:	| ([Map](https://goo.gl/maps/zu5fYnitcvZi36ng8)) | ([Yelp](https://www.yelp.com/biz/madison-falls-port-angeles)) |
-| 3:00 | Hurricane Ridge Visitors | :national_park: |	([Map](https://g.page/hurricane-ridge?share)) | ([Yelp](https://www.yelp.com/biz/hurricane-ridge-visitor-center-port-angeles)) |
-| 4:00 | Morse Creek Overlook | :national_park: |	([Map](https://goo.gl/maps/gzBA4q86dkfLxWBF6)) | ([Google Photos](https://www.google.com/maps/place/Morse+Creek+Overlook/@48.0125112,-123.3712433,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipNZ2B4sTGJtjFk_LqFWhiePkc8KP1-wbfNwpd9B!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipNZ2B4sTGJtjFk_LqFWhiePkc8KP1-wbfNwpd9B%3Dw213-h120-k-no!7i5312!8i2988!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548fb5c33d5031ad:0xe078cc8fa4532287!8m2!3d48.0125116!4d-123.3712426))
-| 4:30 |Overlook - Victoria, BC _optional_ | :national_park: | ([Map](https://goo.gl/maps/ZfJisdKqi56VWkeRA)) | ([Google Photos](https://www.google.com/maps/place/Overlook+-+Victoria+B.C,+M.T+Douglas,+dungeness+Wildlife+refugee/@48.0138283,-123.3730116,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ%3Dw360-h170-k-no!7i4032!8i1908!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548fb58cbb28db05:0x7742fa386f73cc53!8m2!3d48.0139058!4d-123.3729297)
-| 7:00 | Noah's Ark Restaurant | :hamburger: |
-| 8:00 | Hampton Inn & Suites |  :sleeping: | ([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
-
-
-## Day 9 - Th, June 11th
+## Day 8 - Th, June 11th
 
 Day Lucia can skip
 
@@ -173,6 +185,23 @@ Day Lucia can skip
 | 7:00 | Seattle Ferry Terminal | :ferry: |	([Map](https://goo.gl/maps/oj46LQf42FoBe37R6)) |
 | 8:30 | Hampton Inn & Suites | :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
+## Day 9 - We, June 10th
+
+|     |     |     |     |     |     | 
+| --- | --- | --- | --- | --- | --- |
+| 8:00 | Hampton Inn & Suites | :alarm_clock: |
+| 10:30 |  |  |  | Near Discovery Bay | Start reverse :octocat: |
+| 11:00 | Black Bear Diner | :bread:	| ([Map](https://goo.gl/maps/S2xNxd5QX6Ast4MP9)) | ([Yelp](https://www.yelp.com/biz/black-bear-diner-sequim)) |
+| 11:00 | Telsa Supercharger | :battery:	| ([Map](https://goo.gl/maps/UX12RY1QjzwrUSWi9)) | (No Yelp) |
+| 12:30 | Turn left onto Race St. | | ([Map](https://goo.gl/maps/N9ppG9AV6Kg48aweA)) | | End :octocat: |
+| 1:00 | Hurricane Ridge Visitors | :national_park: |	([Map](https://g.page/hurricane-ridge?share)) | ([Yelp](https://www.yelp.com/biz/hurricane-ridge-visitor-center-port-angeles)) |
+| 2:00 | Morse Creek Overlook | :national_park: |	([Map](https://goo.gl/maps/gzBA4q86dkfLxWBF6)) | ([Google Photos](https://www.google.com/maps/place/Morse+Creek+Overlook/@48.0125112,-123.3712433,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipNZ2B4sTGJtjFk_LqFWhiePkc8KP1-wbfNwpd9B!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipNZ2B4sTGJtjFk_LqFWhiePkc8KP1-wbfNwpd9B%3Dw213-h120-k-no!7i5312!8i2988!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548fb5c33d5031ad:0xe078cc8fa4532287!8m2!3d48.0125116!4d-123.3712426))
+| 2:15 |Overlook - Victoria, BC _optional_ | :national_park: | ([Map](https://goo.gl/maps/ZfJisdKqi56VWkeRA)) | ([Google Photos](https://www.google.com/maps/place/Overlook+-+Victoria+B.C,+M.T+Douglas,+dungeness+Wildlife+refugee/@48.0138283,-123.3730116,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ%3Dw360-h170-k-no!7i4032!8i1908!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548fb58cbb28db05:0x7742fa386f73cc53!8m2!3d48.0139058!4d-123.3729297)
+| 3:30 | Glines Canyon Dam Spillway Overlook | :evergreen_tree:	| ([Map](https://goo.gl/maps/Zt6eDtThqpp5e8SM6)) | 						([Google Photos](https://www.google.com/maps/place/Glines+Canyon+Dam+Spillway+Overlook/@48.0023681,-123.600155,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipObGxbBkOASfxcfrLyfSWKSPQOk6n5Phhco3QR8!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipObGxbBkOASfxcfrLyfSWKSPQOk6n5Phhco3QR8%3Dw140-h248-k-no!7i2268!8i4032!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548e4c76705ae197:0x7c21c3c20b2da08!8m2!3d48.0023683!4d-123.6001557)) |
+| 4:00 | Madison Falls Trailhead | :national_park:	| ([Map](https://goo.gl/maps/zu5fYnitcvZi36ng8)) | ([Yelp](https://www.yelp.com/biz/madison-falls-port-angeles)) |
+| 5:00 | Grannies Ark Restaurant _optional_ | :hamburger: | | ([Website](https://grannyscafe.net/)) | It is 10 minutes from trailhead to Grannies. Closes at 6:00 Start :octocat: |
+| 6:30 |  |  |  | Near Discovery Bay | End :octocat: |
+| 8:00 | Hampton Inn & Suites |  :sleeping: | ([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 
 ## Day 10 - Fr, June 12th
 
