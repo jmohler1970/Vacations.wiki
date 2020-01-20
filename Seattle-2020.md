@@ -10,12 +10,12 @@ Why this might be better than long version:
 * Day 2 has fancy ice cream anyway
 
 
-|     |     |     |     |     |     |
+| Time | Location | Type | Maps | Review | Notes |
 | --- | --- | --- | --- | --- | --- |
 | 7:30 | Fullerton, Buena Park | :alarm_clock: | | |
-| 8:00 | Pick up Lucia, Andrew, Adrian | :taxi: | | | Call Uber |
+| 8:00 | Uber | :taxi: | | | Pick up Lucia, Andrew, Adrian |
 | 9:00 | Long Beach Airport Municipal | :airplane: | |  |
-| 9:30 | Eat | | | |
+| 9:30 | Eat | | | | Eat whatever at airport |
 | 11:10 | JetBlue 2506 _Departure_ | | | | Airbus A320 |
 | 1:51 | Seattle-Tacoma Int'l Airport | :airplane: |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) | | Gate S7 |
 | 2:30 | North I-405 |
@@ -28,7 +28,7 @@ Why this might be better than long version:
 
 Lucia: Overall not asking for any extra walking, but just getting through the airports will be walking
 
-|     |     |     |     |     |     |
+| Time | Location | Type | Maps | Review | Notes |
 | --- | --- | --- | --- | --- | --- |
 | 7:30 | Fullerton, Buena Park | :alarm_clock: | | |
 | 8:00 | Pick up Lucia, Andrew, Adrian | :taxi: | | | Call Uber |
@@ -53,26 +53,26 @@ Lucia: Overall not asking for any extra walking, but just getting through the ai
 
 Lucia drive day. The big walk will be to the border monument
 
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
+| Time | Location | Type | Maps | Review | Notes |
+| --- | --- | --- | --- | --- | --- |
 | 7:00 | Angel of The Winds | :alarm_clock: | ([Map](https://g.page/AOTWCasinoresort?share)) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
-| 8:00 | Katie's Kitchen | :fried_egg: | | ([Website](https://www.angelofthewinds.com/dining/katies-kitchen/)) | 					([Yelp](https://www.yelp.com/biz/snow-goose-produce-mount-vernon-2)) |
-| 9:00 | Angel of The Winds _departure_ | :hotel: | ([Map](https://g.page/AOTWCasinoresort?share)) | Peace Arch is 70 miles / 1h 10 min |
-| 9:05 | | | Join I-5 north | Start :octocat: |
-| 9:45 | | | Continue I-5 north | Exit 274 - Peace Portal Drive turn right. End :octocat: |
-| 10:00 | Peace Arch Historical Park | :national_park: |	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-state-park-blaine)) | Exit 274 :restroom: Priority on Lucia walking. 0.1 mile is America's kitchen meeting hall. Restroom and benches to sit is 0.2 mile. End of paved trail 0.3 Monument is at 0.4  |
+| 8:00 | Katie's Kitchen | :fried_egg: | | ([Yelp](https://www.yelp.com/biz/snow-goose-produce-mount-vernon-2)) ([Website](https://www.angelofthewinds.com/dining/katies-kitchen/)) | 					 |
+| 9:00 | Angel of The Winds _departure_ | :hotel: | ([Map](https://g.page/AOTWCasinoresort?share)) | | Peace Arch is 70 miles / 1h 10 min |
+| 9:05 | | | Join I-5 north | | Start :octocat: |
+| 9:45 | | | Continue I-5 north | Exit 274 - Peace Portal Drive turn right. | End :octocat: |
+| 10:00 | Peace Arch Historical Park | :national_park: |	([Map](https://goo.gl/maps/atnCMVueBmX3ktd19)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-state-park-blaine)) ([Directions](https://goo.gl/maps/CFiSR9ssj3eyR5rP7)) | Exit 274 :restroom: 0.1 mile: America's Kitchen. 0.2 mile Restroom and benches. 0.3 mile End of paved trail 0.4 Monument  |
 | 12:00 | Peace Arch City Cafe	| :hamburger: |	([Map](https://goo.gl/maps/ug8d6y3C4CmM9Sqp6)) | 					([Yelp](https://www.yelp.com/biz/peace-arch-city-cafe-blaine)) |
-| 1:00 | | | Join I-5 south | Start reverse :octocat: |
-| 1:45 | | | End I-5 south | Exit 232 - Cook Road turn left. End reverse :octocat: |
-| 2:00 | Tesla Supercharger | :battery: | ([Map](https://goo.gl/maps/MbH7cPgkEhYguamv5)) | ([Yelp](https://www.yelp.com/biz/tesla-supercharger-burlington-burlington)) | Car should have 100 miles of range. Jack-in-the-Box is there for :restroom: |
-| 2:05 | | | | Start reverse :octocat: |
+| 1:00 | | | Join I-5 south | | Start reverse :octocat: |
+| 1:45 | | | End I-5 south | Exit 232 - Cook Road turn left. | End reverse :octocat: |
+| 2:00 | Tesla Supercharger | :battery: | ([Map](https://goo.gl/maps/MbH7cPgkEhYguamv5)) | ([Yelp](https://www.yelp.com/biz/tesla-supercharger-burlington-burlington)) | Car should have 100 miles of range. Jack-in-the-Box has :restroom: |
+| 2:05 | | | | | Start reverse :octocat: |
 | 2:30 | Faithland Growers | :ice_cream: | ([Map](https://goo.gl/maps/VBTd22ghfPhtEKwNA)) | |
-| 3:15 | Deception Pass Bridge | :national_park: | ([Map](https://goo.gl/maps/1UseDACGETJ91uFg8)) | ([Yelp](https://www.yelp.com/biz/deception-pass-bridge-anacortes)) | Go over bridges to paid parking lot, to kiosk and :restroom: End reverse :octocat: |
-| 3:30 | | | | Start :octocat: |
-| 3:40 | | | | Turn left at Rosario Road. End :octocat: |
+| 3:15 | Deception Pass Bridge | :national_park: | ([Map](https://goo.gl/maps/1UseDACGETJ91uFg8)) | ([Yelp](https://www.yelp.com/biz/deception-pass-bridge-anacortes)) | Over bridges to paid parking lot, to kiosk and :restroom: End reverse :octocat: |
+| 3:30 | | | | | Start :octocat: |
+| 3:40 | | | | | Turn left at Rosario Road. End :octocat: |
 | 4:00 | Anacortez Ferry Terminal | :ferry: | ([Map](https://goo.gl/maps/fToExBDbQYDRjpBq9)) | ([Yelp](https://www.yelp.com/biz/anacortes-ferry-terminal-anacortes)) | :restroom: and food at terminal |
 | 6:00 | Friday Harbor Ferry | :ferry: | ([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) | ([Schedules](https://www.wsdot.com/ferries/schedule/)) [(Yelp)](https://www.yelp.com/biz/friday-harbor-ferry-terminal-friday-harbor) |
-| 7:00 | Van Go’s Pizza	 | :pizza:              | ([Map](https://g.page/vangopizza?share)) | ([Yelp](https://www.yelp.com/biz/van-gos-pizza-friday-harbor)) Closes at 8:00 |
+| 7:00 | Van Go’s Pizza	 | :pizza:              | ([Map](https://g.page/vangopizza?share)) | ([Yelp](https://www.yelp.com/biz/van-gos-pizza-friday-harbor)) | Closes at 8:00 |
 | 8:00 | Earthbox Inn & Spa | :sleeping: | ([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8)) | ([Yelp](https://www.yelp.com/biz/earthbox-inn-and-spa-friday-harbor)) |
 
 
@@ -80,14 +80,14 @@ Lucia drive day. The big walk will be to the border monument
 
 Lucia does not have any walking expeditions but it does have kayaking. The museum is close to whatever restaurant we will eat at
 
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
-| 7:00 | Earthbox Inn & Spa | :alarm_clock: |
+| Time | Location | Type | Maps | Review | Notes |
+| --- | --- | --- | --- | --- | --- |
+| 7:00 | Earthbox Inn & Spa | :alarm_clock: | | | :bread: Breakfast in hotel room |
 | 8:00 | Friday Harbor Ferry | :ferry: | ([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) | ([Yelp](https://www.yelp.com/biz/friday-harbor-ferry-terminal-friday-harbor)) |
 | 8:30 | Departure |
 | 9:15 | Orcas Island Ferry | :ferry: |	([Map](https://goo.gl/maps/4U5Cxu35L97mNG2K7)) | ([Yelp](https://www.yelp.com/biz/orcas-island-ferry-terminal-eastsound)) |
-| 10:00 | Orcas Adventures | :rowboat: | ([Map](https://goo.gl/maps/HLtCYPHDjYgodPvk7)) | ([Yelp](https://www.yelp.com/biz/moran-state-park-eastsound)) | Andrew can kayak Lucia all over the pond. Adrian can kayak James |
-| 1:30 | Luna's Cafe & The Three Sisters Bakery	| | ([Map](https://goo.gl/maps/DR2WEnz3HDhDN4vP7)) | [Website](https://www.lunas.cafe/) |
+| 10:00 | Orcas Adventures | :rowboat: | ([Map](https://goo.gl/maps/HLtCYPHDjYgodPvk7)) | ([Yelp](https://www.yelp.com/biz/moran-state-park-eastsound)) ([Directions](https://goo.gl/maps/GHHQxFfhhimn7Ygg6)) | Andrew can kayak Lucia all over the pond. Adrian can kayak James. 30 min drive |
+| 1:30 | Luna's Cafe & The Three Sisters Bakery	| | ([Map](https://goo.gl/maps/DR2WEnz3HDhDN4vP7)) | ([Website](https://www.lunas.cafe/)) |
 | 3:00 | Orcas Island Historical Museum _optional_ | |	([Map](https://goo.gl/maps/4pYsvhhTHaxYBm2c9)) | ([Yelp](https://www.yelp.com/biz/orcas-island-historical-museum-eastsound)) |
 | 5:00 | Ellsworth Storey’s Tower	| :european_castle: |	([Map](https://goo.gl/maps/nKpqMytnZ7vqtJTq9)) | ([Yelp](https://www.yelp.com/biz/mount-constitution-eastsound)) | :restroom: per yelp review |
 | 6:00 | Pizzeria Portofino _optional_	| :pizza: |	([Map](https://goo.gl/maps/LXp19KHNDnWh9d5e8)) | ([Yelp](https://www.yelp.com/biz/pizzeria-portofino-eastsound)) Open 4:00 to 9:00 |
@@ -100,16 +100,15 @@ Lucia does not have any walking expeditions but it does have kayaking. The museu
 
 ## Day 4 - Sa, June 6th
 
-Lucia walk down the cities street can back up. Whale Museum is at bottom. Minimal drive day
+Lucia walk only day
 
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
-| 9:00 | Earthbox Inn & Spa | :alarm_clock: |
+| Time | Location | Type | Maps | Review | Notes |
+| --- | --- | --- | --- | --- | --- |
+| 9:00 | Earthbox Inn & Spa | :alarm_clock: | | | :bread: Breakfast in hotel room |
 | 10:00 |Earthbox Inn & Spa | :swimming_man: | | | AP and AP can swim at the pool to their hearts content |
-| 2:00 | Spring Street Deli | | ([Map](https://goo.gl/maps/Vp8xekJYchud4RTbA)) |
-| 1:00 | The Whale Museum | :whale2: | ([Map](https://goo.gl/maps/4aPheVjUJ3HL36L7A))	 |
-| 3:00 | San Juan Historical Museum _optional_ |	| ([Map](https://goo.gl/maps/eCTW9hkD4M7RETMJA)) | ([Map](http://www.sjmuseum.org/)) |
-| 4:00 | Kings Market | :convenience_store: |	([Map](https://goo.gl/maps/LvSpZMY4Cop9NSEv9)) | ([Website](http://www.kings-market.com/)) |
+| 2:00 | Spring Street Deli | | ([Map](https://goo.gl/maps/Vp8xekJYchud4RTbA)) ([Directions](https://goo.gl/maps/foKJH1KbUQqs381p7)) | ([Yelp](https://www.yelp.com/biz/spring-street-deli-friday-harbor))  |
+| 3:00 | The Whale Museum | :whale2: | ([Map](https://goo.gl/maps/4aPheVjUJ3HL36L7A)) ([Directions](https://goo.gl/maps/jJU6x7UEQEKg7D9f7))	 |
+| 4:00 | Kings Market | :convenience_store: |	([Map](https://goo.gl/maps/LvSpZMY4Cop9NSEv9)) ([Directions](https://goo.gl/maps/6wAZCdnyuZSioG5QA)) | ([Website](http://www.kings-market.com/))  |
 | 5:00 | Earthbox Inn & Spa |	 :sleeping: |	([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8)) |
 
 
@@ -117,24 +116,25 @@ Lucia walk down the cities street can back up. Whale Museum is at bottom. Minima
 
 Drive around the island.
 
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
-| 9:00 | Earthbox Inn & Spa	| :alarm_clock: |
-| 10:30 | American Camp Visitors | :national_park: |	([Map](https://goo.gl/maps/HEwRv8uwGXroUQuj9)) | | this has fewer amenities. There is a historic walk past the officers building and to Robert's Rock.  Point out that English Camp has more things to see and is a smaller area. I suspect visitors center has :restroom: |
-| 11:00 | Cattle Point Lighthouse | :national_park: |	([Map](https://goo.gl/maps/w8bSc5x2GTFXYAV59)) | | AP and AP need to go on the beach and make a fort with the dead trees. Cattle point lighthouse has a real small parking lot. It might be easier to go to South Beach. Highly likely this area does not have :restroom: |
+| Time | Location | Type | Maps | Review | Notes |
+| --- | --- | --- | --- | --- | --- |
+| 8:30 | Earthbox Inn & Spa	| :alarm_clock: | | | :bread: Breakfast in hotel room |
+| 9:30 | Depart | | | |
+| 10:00 | American Camp Visitors | :national_park: |	([Map](https://goo.gl/maps/HEwRv8uwGXroUQuj9)) ([Directions](https://goo.gl/maps/QVr2KYbSFQ22n9sw7)) |  | this has fewer amenities. There is a historic walk past the officers building and to Robert's Rock.  Point out that English Camp has more things to see and is a smaller area. I suspect visitors center has :restroom: English camp is expected to be nicer. 15 min drive |
+| 11:00 | Cattle Point Lighthouse | :national_park: |	([Map](https://goo.gl/maps/w8bSc5x2GTFXYAV59)) ([Directions](https://goo.gl/maps/1wkU4zo12WC7whpj9)) | | AP and AP need to go on the beach and make a fort with the dead trees. Cattle point lighthouse has a real small parking lot. It might be easier to go to South Beach. Highly likely this area does not have :restroom: 10 min drive |
 | 1:00 | Lime Kiln Point State Park | :national_park:	 | ([Map](https://goo.gl/maps/kdLs3JadiyC81EWF8)) | | Has :restroom: Has lighthouse. Has lookouts. I can't find the kiln, but there are lots of stuff to see. Probably a better walking area than American Camp  |
 | 2:00 | Krystal Acres Alpaca | :horse: |	([Map](https://goo.gl/maps/Gy1voRPzU55AnMCm7)) | | Left hand side of main road. IMHO, alpacas are more unusual than Lavender  |
 | 3:00 | Madrona Bar & Grill | :hamburger: |	([Map](https://goo.gl/maps/dLcVwSakwF25iNKV6)) | | Lot's of quaintness here. Late in the day |
-| 4:30 | English Camp, San Juan | :national_park: |	([Map](https://goo.gl/maps/ZzSBFJ58W6SEEdNw5)) | | Backtracking |
+| 4:30 | English Camp, San Juan | :national_park: |	([Map](https://goo.gl/maps/ZzSBFJ58W6SEEdNw5)) | ([Yelp](https://www.yelp.com/biz/english-camp-friday-harbor)) | Backtracking |
 | 7:00 | Earthbox Inn & Spa | :sleeping: |	([Map](https://goo.gl/maps/kHQxaC6Fto3XCyQc8)) |
 
 ## Day 6 - Mo, June 8th
 
 Lucia may be in car while kids run around Fort Casey. Packing and un packing was a lot of work. Lucia drives from Port Townsend to Bremerton
 
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
-| 8:00  | Earthbox Inn & Spa | :alarm_clock: |
+| Time | Location | Type | Maps | Review | Notes |
+| --- | --- | --- | --- | --- | --- |
+| 8:00  | Earthbox Inn & Spa | :alarm_clock: | | | :bread: Breakfast in hotel room |
 | 9:00  | The Bean Cafe | :fried_egg: :coffee: | ([Map](https://goo.gl/maps/TD72wS27Yxt2UjVGA)) | ([Yelp](https://www.yelp.com/biz/the-bean-cafe-friday-harbor-2)) | Like to do in 1/2 hour, but there is a lot of stuff to pack |
 | 10:30 | Friday Harbor Ferry | :ferry: |		([Map](https://goo.gl/maps/UkXJ4VE11GsefJWo6)) |
 | 11:00 | Departure _exact_ | :ferry:  |  |
@@ -152,8 +152,8 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 
 ## Day 7 - Tu, June 9th
 
-|     |     |     |     |     |    
-| --- | --- | --- | --- | --- |
+| Time | Location | Type | Maps | Review | Notes |   
+| --- | --- | --- | --- | --- | --- |
 | 7:00 | Hampton Inn & Suites | :alarm_clock: |
 | 8:15 | Bremerton Ferry Terminal | :ferry: |
 | 8:45 | Leave Bremerton _exact_ | :ferry: | | Start :octocat: |
@@ -174,24 +174,24 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 
 Day Lucia can skip
 
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
+| Time | Location | Type | Maps | Review | Notes |
+| --- | --- | --- | --- | --- | --- |
 | 8:00 | Hampton Inn & Suites | :alarm_clock: |
 | 8:15 | Bremerton Ferry Terminal | :ferry: |
 | 8:45 | Leave Bremerton _exact_ | :ferry: |
 | 9:45 | Seattle Ferry Terminal | :ferry: |	([Map](https://goo.gl/maps/uBQVbmMehU1HTz8q6)) |
-| 11:00 | Klondike Gold Rush National Historic Park | :national_park: | ([Map](https://goo.gl/maps/juq9HJfnjb9HY6gLA)) | ([Yelp](https://www.yelp.com/biz/klondike-gold-rush-national-historical-park-seattle-unit-seattle)) |
+| 11:00 | Klondike Gold Rush National Historic Park | :national_park: | ([Map](https://goo.gl/maps/juq9HJfnjb9HY6gLA)) ([Directions](https://goo.gl/maps/w1QcsYZK1Ek5yLc98)) | ([Yelp](https://www.yelp.com/biz/klondike-gold-rush-national-historical-park-seattle-unit-seattle)) |
 | 1:00 | Pecos Pit Bar-B-Que | :poultry_leg:	| ([Map](https://goo.gl/maps/WR8gn8VAAnhVS8yh6)) | ([Yelp](https://www.yelp.com/biz/pecos-pit-bar-b-que-seattle-3))|
-| 2:00 | Living Computers Museum + Labs | :office: |	([Map](https://goo.gl/maps/k2oDjq3Ud2JHmtPq9)) | ([Yelp](https://www.yelp.com/biz/living-computers-museum-labs-seattle)) ([Website](https://www.livingcomputers.org/)) _Closed: Mo Tu_ |
-| 5:00 | Starbucks Reserve  _optional_ | :coffee: | [Map](https://goo.gl/maps/SVB4iovcivpzQbq2A) ([Yelp](https://www.yelp.com/biz/starbucks-seattle-397)) |
-| 6:00 | Molly Moon’s Homemade _optional_ | :ice_cream: |	[Map](https://goo.gl/maps/p67MyCZwccuyEe1x9) | ([Yelp](https://www.yelp.com/biz/molly-moons-homemade-ice-cream-seattle-3)) |
+| 2:00 | Living Computers Museum + Labs | :office: |	([Map](https://goo.gl/maps/k2oDjq3Ud2JHmtPq9)) | ([Yelp](https://www.yelp.com/biz/living-computers-museum-labs-seattle)) ([Website](https://www.livingcomputers.org/)) | ç |
+| 5:00 | Starbucks Reserve  _optional_ | :coffee: | ([Map](https://goo.gl/maps/SVB4iovcivpzQbq2A)) ([Yelp](https://www.yelp.com/biz/starbucks-seattle-397)) |
+| 6:00 | Molly Moon’s Homemade _optional_ | :ice_cream: |	([Map](https://goo.gl/maps/p67MyCZwccuyEe1x9)) | ([Yelp](https://www.yelp.com/biz/molly-moons-homemade-ice-cream-seattle-3)) |
 | 7:00 | Seattle Ferry Terminal | :ferry: |	([Map](https://goo.gl/maps/oj46LQf42FoBe37R6)) |
 | 8:30 | Hampton Inn & Suites | :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
 ## Day 9 - We, June 10th
 
-|     |     |     |     |     |     | 
-| --- | --- | --- | --- | --- | --- |
+| Time | Location | Type | Maps | Review | Notes |
+| --- | --- | --- | --- | --- | --- | 
 | 8:00 | Hampton Inn & Suites | :alarm_clock: |
 | 10:30 |  |  |  | Near Discovery Bay | Start reverse :octocat: |
 | 11:00 | Black Bear Diner | :bread:	| ([Map](https://goo.gl/maps/S2xNxd5QX6Ast4MP9)) | ([Yelp](https://www.yelp.com/biz/black-bear-diner-sequim)) |
@@ -202,14 +202,14 @@ Day Lucia can skip
 | 2:15 |Overlook - Victoria, BC _optional_ | :national_park: | ([Map](https://goo.gl/maps/ZfJisdKqi56VWkeRA)) | ([Google Photos](https://www.google.com/maps/place/Overlook+-+Victoria+B.C,+M.T+Douglas,+dungeness+Wildlife+refugee/@48.0138283,-123.3730116,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMcFlCSzzvgnFiQQwUbgj5PWXW_eGVDBps9i-nZ%3Dw360-h170-k-no!7i4032!8i1908!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548fb58cbb28db05:0x7742fa386f73cc53!8m2!3d48.0139058!4d-123.3729297)
 | 3:30 | Glines Canyon Dam Spillway Overlook | :evergreen_tree:	| ([Map](https://goo.gl/maps/Zt6eDtThqpp5e8SM6)) | 						([Google Photos](https://www.google.com/maps/place/Glines+Canyon+Dam+Spillway+Overlook/@48.0023681,-123.600155,3a,75y,90t/data=!3m8!1e2!3m6!1sAF1QipObGxbBkOASfxcfrLyfSWKSPQOk6n5Phhco3QR8!2e10!3e12!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipObGxbBkOASfxcfrLyfSWKSPQOk6n5Phhco3QR8%3Dw140-h248-k-no!7i2268!8i4032!4m13!1m7!3m6!1s0x5490102c93e83355:0x102565466944d59a!2sSeattle,+WA!3b1!8m2!3d47.6062095!4d-122.3320708!3m4!1s0x548e4c76705ae197:0x7c21c3c20b2da08!8m2!3d48.0023683!4d-123.6001557)) |
 | 4:00 | Madison Falls Trailhead | :national_park:	| ([Map](https://goo.gl/maps/zu5fYnitcvZi36ng8)) | ([Yelp](https://www.yelp.com/biz/madison-falls-port-angeles)) |
-| 5:00 | Grannies Ark Restaurant _optional_ | :hamburger: | | ([Website](https://grannyscafe.net/)) | It is 10 minutes from trailhead to Grannies. Closes at 6:00 Start :octocat: |
+| 5:00 | Grannies Ark Restaurant _optional_ | :hamburger: | | ([Website](https://grannyscafe.net/)) | It is 10 minutes from trailhead to Grannies. Closes at 6:00 _Closed: Tu We_ Start :octocat: |
 | 6:30 |  |  |  | Near Discovery Bay | End :octocat: |
 | 8:00 | Hampton Inn & Suites |  :sleeping: | ([Map](https://goo.gl/maps/6miNzW2znooyeiKA8))
 
 ## Day 10 - Fr, June 12th
 
-|     |     |     |     |     |
-| --- | --- | --- | --- | --- |
+| Time | Location | Type | Maps | Review | Notes |
+| --- | --- | --- | --- | --- | --- |
 | 8:00 | Hampton Inn & Suites | :alarm_clock:
 | 9:15 | Leave hotel | :running: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 | 10:00 | Southworth Ferry Terminal | :ferry: |	 ([Map](https://goo.gl/maps/EPCsXzM8vtMPEZs48)) |
