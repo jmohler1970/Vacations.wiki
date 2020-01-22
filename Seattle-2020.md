@@ -170,7 +170,7 @@ Lucia may be in car while kids run around Fort Casey. Packing and un packing was
 | 8:15 | Scoops & Bites _Optional_ | :ice_cream: | ([Map](https://goo.gl/maps/G39TMQdRXg3W58yX9)) | ([Yelp](https://www.yelp.com/biz/scoops-and-bites-bremerton)) | Not in the hotel building, but in the next one over, there are a Starbucks, Subway, Scoops &amp; Bites / Stone Cold, and a Tacos Del Mar. Nearby is Kama'Aina Grill (Hawaiian) |
 | 9:00 | Hampton Inn & Suites | :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
-## Day 8 - Th, June 11th
+## Day 8 - We, June 11th
 
 Day Lucia can skip
 
@@ -188,7 +188,7 @@ Day Lucia can skip
 | 7:00 | Seattle Ferry Terminal | :ferry: |	([Map](https://goo.gl/maps/oj46LQf42FoBe37R6)) |
 | 8:30 | Hampton Inn & Suites | :sleeping: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
 
-## Day 9 - We, June 10th
+## Day 9 - Th, June 10th
 
 | Time | Location | Type | Maps | Review | Notes |
 | --- | --- | --- | --- | --- | --- | 
