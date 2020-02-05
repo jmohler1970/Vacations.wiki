@@ -14,15 +14,15 @@ Why this might be better than long version:
 
 | Time | Location | Type | Maps | Review | Notes |
 | --- | --- | --- | --- | --- | --- |
-| 7:30 | Fullerton, Buena Park | :alarm_clock: | | |
-| 8:00 | Uber | :taxi: | | | Pick up Lucia, Andrew, Adrian |
-| 9:00 | Long Beach Airport | :airplane: | |  |
-| 9:30 | Eat | | | | Eat whatever at airport |
-| 11:10 | :soon: JetBlue 2506 | | | | Airbus A320 |
-| 1:51 | Seattle-Tacoma Int'l Airport | :airplane: |	[Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9) | | Gate S7 |
-| 2:30 | :soon: North I-405 |
-| 2:55 | :end: I-405 | | | | :arrow_left: Exit 26 - WA-527 Bothell Mill Creek.  |
-| 3:30 | Zeek's Pizza | :pizza: | [Map](https://g.page/zeekspizzabothell?share) [Directions](https://www.google.com/maps/dir/Seattle-Tacoma+International+Airport+(SEA),+International+Boulevard,+Seattle,+WA/Zeeks+Pizza,+228th+Street+Southeast,+Bothell,+WA/@47.6372307,-122.3998541,11z/am=t/data=!4m14!4m13!1m5!1m1!1s0x5490435542eafefd:0x99d3d9c4c7dc37b7!2m2!1d-122.3088165!2d47.4502499!1m5!1m1!1s0x54900f0703f1d029:0x1487251f549ae6e4!2m2!1d-122.2119575!2d47.7917171!3e0) | | 30.6 miles |
+| 7:00 | Fullerton, Buena Park | :alarm_clock: | | |
+| 7:30 | Uber | :taxi: | | | Pick up Lucia, Andrew, Adrian |
+| 8:30 | Long Beach Airport | :airplane: | |  |
+| 9:00 | Eat | | | | Eat whatever at airport |
+| 10:20 | :soon: JetBlue 2506 | | | | Airbus A320 |
+| 1:04 | Seattle-Tacoma Int'l Airport | :airplane: |	[Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9) | | Gate S7 |
+| 2:00 | :soon: North I-405 |
+| 2:25 | :end: I-405 | | | | :arrow_left: Exit 26 - WA-527 Bothell Mill Creek.  |
+| 2:30 | Zeek's Pizza | :pizza: | [Map](https://g.page/zeekspizzabothell?share) [Directions](https://www.google.com/maps/dir/Seattle-Tacoma+International+Airport+(SEA),+International+Boulevard,+Seattle,+WA/Zeeks+Pizza,+228th+Street+Southeast,+Bothell,+WA/@47.6372307,-122.3998541,11z/am=t/data=!4m14!4m13!1m5!1m1!1s0x5490435542eafefd:0x99d3d9c4c7dc37b7!2m2!1d-122.3088165!2d47.4502499!1m5!1m1!1s0x54900f0703f1d029:0x1487251f549ae6e4!2m2!1d-122.2119575!2d47.7917171!3e0) | | 30.6 miles |
 | 4:30 | Menchie's Frozen Yogurt | :icecream: | | | Don't forget Yogurtland clone :interrobang: |
 | 6:00 | Angel of The Winds | :sleeping: | [Map](https://g.page/AOTWCasinoresort?share) [Directions](https://goo.gl/maps/Q5JAQyDcmH2b3ac88) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
 
@@ -33,12 +33,12 @@ Lucia: Overall not asking for any extra walking, but just getting through the ai
 
 | Time | Location | Type | Maps | Review | Notes |
 | --- | --- | --- | --- | --- | --- |
-| 7:30 | Fullerton, Buena Park | :alarm_clock: | | |
-| 8:00 | Pick up Lucia, Andrew, Adrian | :taxi: | | | Call Uber |
-| 9:00 | Long Beach Airport | :airplane: | |  |
-| 9:30 | Eat | | | |
-| 11:10 | :soon: JetBlue 2506 | | | | Airbus A320 |
-| 1:51 | Seattle-Tacoma Int'l Airport | :airplane: |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) | | Gate S7 |
+| 7:00 | Fullerton, Buena Park | :alarm_clock: | | |
+| 7:30 | Pick up Lucia, Andrew, Adrian | :taxi: | | | Call Uber |
+| 8:00 | Long Beach Airport | :airplane: | |  |
+| 8:30 | Eat | | | |
+| 10:20 | :soon: JetBlue 2506 | | | | Airbus A320 |
+| 1:04 | Seattle-Tacoma Int'l Airport | :airplane: |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) | | Gate S7 |
 | 2:30 | WalMart _optional_	      | :department_store: |	([Map](https://goo.gl/maps/D3ZxLe7SZQDRnUJq7)) | | ([Chairs Available](https://www.walmart.com/store/2516/renton-wa/search?query=chair)) |
 | 3:00 | Bent Burgers | :hamburger: | ([Map](https://goo.gl/maps/PH9dZSuvU3kb9KWUA)) | ([Website](https://www.bentburgers.com/)) ([Yelp](https://www.yelp.com/biz/bent-burgers-seattle)) | Agent X Burger |
 | 4:00 | Seward Park | :national_park:  | ([Map](https://goo.gl/maps/3i275uvaTkXExTJT6)) |  					([Yelp](https://www.yelp.com/biz/seward-park-seattle-3)) | Recommend heading back to Bent Burger for :restroom: |
@@ -225,16 +225,15 @@ Day Lucia can skip
 
 | Time | Location | Type | Maps | Review | Notes |
 | --- | --- | --- | --- | --- | --- |
-| 8:00 | Hampton Inn & Suites | :alarm_clock:
-| 9:15 | Leave hotel | :running: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
-| 10:00 | Southworth Ferry Terminal | :ferry: |	 ([Map](https://goo.gl/maps/EPCsXzM8vtMPEZs48)) |
-| 10:15 | Leaves | :ferry: |
+|  7:00 | Hampton Inn & Suites | :alarm_clock:
+|  8:30 | Leave hotel | :running: |	([Map](https://goo.gl/maps/6miNzW2znooyeiKA8)) |
+|  9:00 | Southworth Ferry Terminal | :ferry: |	 ([Map](https://goo.gl/maps/EPCsXzM8vtMPEZs48)) |
+|  9:20 | Leaves | :ferry: |
 | 10:55 | Fauntleroy Terminal | :ferry:	|	([Map](https://goo.gl/maps/9wpwBzQC292kMERS9)) | |
-| 11:20 | WalGreens w/charger _optional_ | :convenience_store: :battery: |([Map](https://goo.gl/maps/csxgA4Wce4da8qYJ7)) | 2.5 miles / 10 min |
-| 11:30 | Zippy’s Giant Burgers | :hamburger: |	([Map](https://goo.gl/maps/P8TVE1HCuTk2fQHD9)) | ([Zippy's](http://zippysgiantburgers.com/)) |
-| 1:00 | Seattle-Tacoma Int'l Airport | :airplane: |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) |
-| 2:37 | JetBlue 2507 _Departure_ |
-| 5:16 | Long Beach Municipal _Arrival_	| :airplane: |	 |
+| 10:30 | Seattle-Tacoma Int'l Airport | :airplane: |	([Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9)) |
+| 11:30 | Past Security | | Eat at Airport |
+| 12:34 | JetBlue 2507 _Departure_ | 
+|  3:20 | Long Beach Municipal _Arrival_	| :airplane: |	 |
 
 
 
