@@ -20,11 +20,15 @@ Why this might be better than long version:
 | 9:00 | Eat | | | | Eat whatever at airport |
 | 10:20 | :soon: JetBlue 2506 | | | | Airbus A320 |
 | 1:04 | Seattle-Tacoma Int'l Airport | :airplane: |	[Map](https://goo.gl/maps/FBaV5eQg6ZqPAciR9) | | Gate S7 |
-| 2:00 | :soon: North I-405 |
-| 2:25 | :end: I-405 | | | | :arrow_left: Exit 26 - WA-527 Bothell Mill Creek.  |
-| 2:30 | Zeek's Pizza | :pizza: | [Map](https://g.page/zeekspizzabothell?share) [Directions](https://www.google.com/maps/dir/Seattle-Tacoma+International+Airport+(SEA),+International+Boulevard,+Seattle,+WA/Zeeks+Pizza,+228th+Street+Southeast,+Bothell,+WA/@47.6372307,-122.3998541,11z/am=t/data=!4m14!4m13!1m5!1m1!1s0x5490435542eafefd:0x99d3d9c4c7dc37b7!2m2!1d-122.3088165!2d47.4502499!1m5!1m1!1s0x54900f0703f1d029:0x1487251f549ae6e4!2m2!1d-122.2119575!2d47.7917171!3e0) | | 30.6 miles |
-| 4:30 | Menchie's Frozen Yogurt | :icecream: | | | Don't forget Yogurtland clone :interrobang: |
-| 6:00 | Angel of The Winds | :sleeping: | [Map](https://g.page/AOTWCasinoresort?share) [Directions](https://goo.gl/maps/Q5JAQyDcmH2b3ac88) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
+| 2:00 | :arrow_upper_left: WA-518 East |
+| 2:05 | :arrow_upper_left: I-405 North |
+| 2:40 | :arrow_upper_right: WA-527 South | | | | :arrow_left: Exit 26 - WA-527 North [sic] Bothell Mill Creek. :arrow_left: 228th St. SE |
+| 2:45 | Zeek's Pizza | :pizza: | [Map](https://g.page/zeekspizzabothell?share) [Directions](https://www.google.com/maps/dir/Seattle-Tacoma+International+Airport+(SEA),+International+Boulevard,+Seattle,+WA/Zeeks+Pizza,+228th+Street+Southeast,+Bothell,+WA/@47.6372307,-122.3998541,11z/am=t/data=!4m14!4m13!1m5!1m1!1s0x5490435542eafefd:0x99d3d9c4c7dc37b7!2m2!1d-122.3088165!2d47.4502499!1m5!1m1!1s0x54900f0703f1d029:0x1487251f549ae6e4!2m2!1d-122.2119575!2d47.7917171!3e0) | | 30.6 miles from airport |
+| 4:25 | :arrow_right: I-527 North |
+| 4:30 | Menchie's Frozen Yogurt | :icecream: | | | :leftwards_arrow_with_hook: Don't forget Yogurtland clone :interrobang: |
+| 5:00 | WA-534 East :arrow_right: | | | | aka 208th St. SE |
+| 5:30 | WA-9 North :arrow_left: | | | | aka Woodinville Snohomish Rd |
+| 7:00 | Angel of The Winds | :sleeping: | [Map](https://g.page/AOTWCasinoresort?share) [Directions](https://goo.gl/maps/Q5JAQyDcmH2b3ac88) | 					([Yelp](https://www.yelp.com/biz/angel-of-the-winds-casino-resort-arlington)) ([Website](https://www.angelofthewinds.com/)) |
 
 ## Day 1 - We, June 3rd (Long Version)
 
